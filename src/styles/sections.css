@@ -2363,22 +2363,25 @@
 
 /* Rotating hero words */
 .new-hero__copy .rot {
-  display: inline-grid;
+  display: grid;
   position: relative;
-  vertical-align: baseline;
-  min-height: 1.2em;
-  line-height: 1.04;
-  padding: .08em 0 .12em;
-  margin: -.08em 0 -.12em;
+  width: 100%;
+  height: 1.16em;
+  min-height: 0;
+  line-height: 1;
+  padding: 0;
+  margin: 0;
   overflow: visible;
+  vertical-align: top;
 }
 .new-hero__copy .rot__item {
   grid-area: 1 / 1;
   align-self: start;
+  line-height: 1;
   opacity: 0;
   transform: translateY(42%) rotate(1deg);
   transition: opacity 500ms ease, transform 650ms cubic-bezier(.2,.75,.25,1);
-  white-space: normal;
+  white-space: nowrap;
   overflow: visible;
   pointer-events: none;
 }
