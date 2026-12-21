@@ -37,7 +37,7 @@ function NewHero() {
             <h1>Build a business<br /><em>that runs</em> smoother.</h1>
             <p className="new-hero__lede">I design and build the websites, portals, CRMs and automations that help small teams spend less time managing tools—and more time moving forward.</p>
             <div className="new-hero__actions"><Link to="/contact" className="new-button">Discuss your project <ArrowUpRight /></Link><Link to="/work" className="new-text-link">Explore selected work <ArrowRight /></Link></div>
-            <div className="new-hero__trust"><span className="new-hero__avatar">S</span><span><b>Hey, I'm Sahil.</b><small>Web · No-code · Automation</small></span><span className="new-hero__trust-divider" /><span className="new-hero__availability"><i /> Available for select projects</span></div>
+            <div className="new-hero__trust"><img className="new-hero__avatar" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><span><b>Hey, I'm Sahil.</b><small>Web · No-code · Automation</small></span><span className="new-hero__trust-divider" /><span className="new-hero__availability"><i /> Available for select projects</span></div>
           </div>
           <Blueprint />
         </div>
