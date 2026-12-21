@@ -323,6 +323,8 @@ export const services = [
     glyph: 'layout',
     title: 'Web apps & dashboards',
     short: 'Custom tools that make day-to-day operations easier.',
+    bestFor: 'Teams replacing scattered spreadsheets, manual tracking or disconnected internal tools.',
+    outcome: 'A single workspace for the people, data and tasks involved in daily operations.',
     text: 'Dashboards, internal tools and web apps with a clean component system, responsive layouts and smooth interactions, wired to your APIs. When your team needs it on a phone or a PC, the same code ships as an Android or Windows app.',
     deliverables: [
       'Responsive React or Next.js app',
@@ -339,6 +341,8 @@ export const services = [
     glyph: 'flow',
     title: 'Workflow automation',
     short: 'Move repetitive tasks out of inboxes and spreadsheets.',
+    bestFor: 'Teams repeatedly copying information, chasing updates or sending the same follow-ups.',
+    outcome: 'Connected workflows with clear triggers, useful alerts and fewer manual hand-offs.',
     text: 'n8n, make.com and trigger.dev workflows for lead handling, content publishing, WhatsApp chatbots and AI-assisted tasks, with retries and alerts built in.',
     deliverables: [
       'Mapped workflow with clear triggers',
@@ -355,6 +359,8 @@ export const services = [
     glyph: 'blocks',
     title: 'No-code platforms',
     short: 'Portals and internal tools, shipped fast.',
+    bestFor: 'Businesses that need customers or staff to securely access the right information and actions.',
+    outcome: 'A role-based portal your team can manage without relying on a developer for every small update.',
     text: 'Client portals, internal tools and admin panels in Softr and Airtable, backed by a proper database, so your team can change things without waiting on a developer.',
     deliverables: [
       'Portal or internal tool with user roles',
@@ -371,6 +377,8 @@ export const services = [
     glyph: 'db',
     title: 'Data & system integration',
     short: 'Keep business information connected across your tools.',
+    bestFor: 'Teams whose customer, order or operational data is spread across multiple apps.',
+    outcome: 'More consistent records and dependable information flow between the tools you already use.',
     text: 'Supabase, Airtable and MongoDB set up properly and connected to your apps through REST APIs, webhooks and OAuth, with validation that keeps every record consistent.',
     deliverables: [
       'Schema and data model',
@@ -387,6 +395,8 @@ export const services = [
     glyph: 'globe',
     title: 'Business websites',
     short: 'Fast, clear websites built to turn visits into enquiries.',
+    bestFor: 'Businesses that need a credible online presence and a clearer path from visit to enquiry.',
+    outcome: 'A responsive website with clear messaging, useful calls to action and enquiry capture.',
     text: 'Landing pages, business websites and Shopify stores that load fast, look sharp on every screen and are easy for you to update. Built in Framer or Squarespace when you want to edit it yourself, or in code when you need more.',
     deliverables: [
       'Designed, responsive website',
@@ -441,6 +451,7 @@ export const faqs = [
 export const briefOptions = {
   tools: ['Google Sheets', 'Airtable', 'Softr', 'Supabase', 'Framer', 'Squarespace', 'Shopify', 'WhatsApp', 'Gmail', 'Notion', 'A CRM', 'Other'],
   size: ['A quick fix or small task', 'A complete project', 'Ongoing work', 'Not sure yet'],
+  budget: ['Under ₹15,000', '₹15,000–₹30,000', '₹30,000–₹60,000', '₹60,000+', 'Not sure yet'],
   timeline: ['As soon as possible', 'Within a month', 'Within 3 months', 'Flexible'],
 };
 
