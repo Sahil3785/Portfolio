@@ -238,7 +238,7 @@ export const experience = [
 ];
 
 export const skills = [
-  { category: 'No-code platforms', glyph: 'blocks', items: ['Softr', 'Airtable', 'Airtable Interfaces', 'Supabase as a no-code backend'] },
+  { category: 'No-code platforms', glyph: 'blocks', items: ['Softr', 'Softr Vibe Coding', 'Airtable', 'Airtable Interfaces', 'Supabase as a no-code backend'] },
   { category: 'Website builders', glyph: 'globe', items: ['Framer', 'Squarespace', 'Responsive design', 'SEO setup', 'Custom domains'] },
   { category: 'Automation', glyph: 'flow', items: ['n8n', 'make.com', 'trigger.dev', 'WhatsApp chatbots', 'AI-assisted workflows', 'Scheduled jobs'] },
   { category: 'Frontend', glyph: 'layout', items: ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Vite', 'Three.js'] },
@@ -266,18 +266,18 @@ export const pages = [
     label: 'Services',
     nav: true,
     title: 'Services | Sahil',
-    description: 'Frontend development, automations, no-code platforms, database integration and websites.',
-    lines: ['Services built', 'around your work.'],
-    lede: 'Five ways I help teams move faster. Pick one, or combine them into a single system that runs on its own.',
+    description: 'Business websites, custom dashboards, client portals, CRM systems and workflow automation built around how your team works.',
+    lines: ['Business systems', 'built around you.'],
+    lede: 'From a polished website to the systems behind daily operations, build only what your business needs — and connect it all when you are ready.',
   },
   {
     path: '/work',
     label: 'Work',
     nav: true,
     title: 'Work | Sahil',
-    description: 'Selected projects: a school portal on web, Android and Windows, desktop apps, CRMs and automation layers.',
+    description: 'Selected work across business CRMs, quotation workflows, client portals, custom apps and automation systems.'
     lines: ['Selected work'],
-    lede: 'School portals, desktop apps, CRMs and automation layers, each built to keep running without supervision.',
+    lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.'
   },
   {
     path: '/about',
@@ -286,7 +286,7 @@ export const pages = [
     title: 'About | Sahil',
     description: 'Who Sahil is, how he works, and what he focuses on.',
     lines: ['The person behind', 'the workflows.'],
-    lede: 'A developer who likes systems that quietly do their job, and pages that feel good to use.',
+    lede: 'I combine practical business thinking with frontend development, no-code platforms and automation to make everyday work simpler.'
   },
   {
     path: '/experience',
@@ -295,7 +295,7 @@ export const pages = [
     title: 'Experience | Sahil',
     description: 'Roles, responsibilities and education.',
     lines: ['Where I have', 'built things.'],
-    lede: 'Three roles building no-code platforms and automation that teams rely on every day, alongside a degree in computer applications.',
+    lede: 'Experience building client portals, business apps, websites and connected workflows, alongside a degree in computer applications.'
   },
   {
     path: '/skills',
@@ -309,7 +309,7 @@ export const pages = [
     path: '/contact',
     label: 'Contact',
     title: 'Start a project | Sahil',
-    description: 'Build a project brief in two minutes. Replies within 24 hours.',
+    description: 'Tell Sahil what your business needs. Share a project brief for a website, portal, CRM or automation and get a clear next step.'
   },
 ];
 
@@ -321,8 +321,8 @@ export const services = [
     id: 'frontend',
     cta: 'Plan a frontend build',
     glyph: 'layout',
-    title: 'Frontend development',
-    short: 'Web, Android and Windows apps from one codebase.',
+    title: 'Web apps & dashboards',
+    short: 'Custom tools that make day-to-day operations easier.'
     text: 'Dashboards, internal tools and web apps with a clean component system, responsive layouts and smooth interactions, wired to your APIs. When your team needs it on a phone or a PC, the same code ships as an Android or Windows app.',
     deliverables: [
       'Responsive React or Next.js app',
@@ -337,8 +337,8 @@ export const services = [
     id: 'automation',
     cta: 'Plan an automation',
     glyph: 'flow',
-    title: 'Automations',
-    short: 'Workflows that take repetitive work off your plate.',
+    title: 'Workflow automation',
+    short: 'Move repetitive tasks out of inboxes and spreadsheets.'
     text: 'n8n, make.com and trigger.dev workflows for lead handling, content publishing, WhatsApp chatbots and AI-assisted tasks, with retries and alerts built in.',
     deliverables: [
       'Mapped workflow with clear triggers',
@@ -369,8 +369,8 @@ export const services = [
     id: 'database',
     cta: 'Plan a database integration',
     glyph: 'db',
-    title: 'Database integration',
-    short: 'Your data, connected and always in sync.',
+    title: 'Data & system integration',
+    short: 'Keep business information connected across your tools.'
     text: 'Supabase, Airtable and MongoDB set up properly and connected to your apps through REST APIs, webhooks and OAuth, with validation that keeps every record consistent.',
     deliverables: [
       'Schema and data model',
@@ -385,8 +385,8 @@ export const services = [
     id: 'websites',
     cta: 'Plan a website',
     glyph: 'globe',
-    title: 'Websites',
-    short: 'Framer, Squarespace and custom-coded sites that convert.',
+    title: 'Business websites',
+    short: 'Fast, clear websites built to turn visits into enquiries.'
     text: 'Landing pages, business websites and Shopify stores that load fast, look sharp on every screen and are easy for you to update. Built in Framer or Squarespace when you want to edit it yourself, or in code when you need more.',
     deliverables: [
       'Designed, responsive website',
