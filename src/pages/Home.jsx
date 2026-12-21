@@ -2,6 +2,7 @@ import { ArrowRight, ArrowUpRight } from '../components/Icons';
 import Rotator from '../components/motion/Rotator';
 import { Link } from '../lib/router';
 import { profile, projects, services, experience } from '../data/content';
+import '../styles/business-redesign.css';
 
 const featured = [
   projects.find((p) => p.title === 'Asha Deep School Portal'),
@@ -14,8 +15,7 @@ function Blueprint() {
     <div className="new-hero__blueprint" aria-label="Example business workflow from website to CRM to automated follow-up">
       <div className="blueprint__top"><span className="blueprint__dots"><i /><i /><i /></span><span>BUSINESS SYSTEM / 001</span><span className="blueprint__live">CONNECTED</span></div>
       <div className="blueprint__canvas">
-        <div className="blueprint__line blueprint__line--one" />
-        <div className="blueprint__line blueprint__line--two" />
+        <div className="blueprint__line blueprint__line--one" /><div className="blueprint__line blueprint__line--two" />
         <div className="blueprint__node blueprint__node--web"><span className="blueprint__icon">↗</span><b>Website</b><small>New enquiry</small></div>
         <div className="blueprint__node blueprint__node--crm"><span className="blueprint__icon">▦</span><b>CRM</b><small>Lead created</small></div>
         <div className="blueprint__node blueprint__node--auto"><span className="blueprint__icon">✳</span><b>Automation</b><small>Follow-up sent</small></div>
@@ -59,11 +59,7 @@ function BusinessOutcomes() {
       <div className="container">
         <div className="new-outcomes__head"><span className="new-label">BUILT AROUND YOUR BUSINESS</span><p>Useful systems should make everyday work clearer—not add another tool to manage.</p></div>
         <div className="new-outcomes__grid">
-          {items.map(([number, title, text]) => (
-            <article className="new-outcome" key={number}>
-              <span>{number}</span><h3>{title}</h3><p>{text}</p>
-            </article>
-          ))}
+          {items.map(([number, title, text]) => <article className="new-outcome" key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}
         </div>
       </div>
     </section>
@@ -76,11 +72,7 @@ function CapabilitySection() {
       <div className="container">
         <div className="new-section-intro"><div><span className="new-label">WHAT I CAN BUILD</span><h2>Good work starts<br />with the <em>right system.</em></h2></div><p>Not another collection of disconnected tools. A practical setup shaped around how your business actually works.</p></div>
         <div className="new-service-list">
-          {services.map((service, i) => (
-            <Link to="/services" key={service.id} className="new-service-row">
-              <span className="new-service-number">0{i + 1}</span><span className="new-service-main"><b>{service.title}</b><small>{service.short}</small></span><span className="new-service-tools">{service.tools.slice(0, 3).join(' / ')}</span><span className="new-service-arrow"><ArrowUpRight /></span>
-            </Link>
-          ))}
+          {services.map((service, i) => <Link to="/services" key={service.id} className="new-service-row"><span className="new-service-number">0{i + 1}</span><span className="new-service-main"><b>{service.title}</b><small>{service.short}</small></span><span className="new-service-tools">{service.tools.slice(0, 3).join(' / ')}</span><span className="new-service-arrow"><ArrowUpRight /></span></Link>)}
         </div>
         <div className="new-capabilities__foot"><span>ONE PROJECT OR A CONNECTED ECOSYSTEM</span><Link to="/services">See all services <ArrowRight /></Link></div>
       </div>
@@ -96,20 +88,13 @@ function SelectedWork() {
         <div className="new-project-grid">
           {featured.map((project, i) => (
             <article className={`new-project new-project--${i + 1}`} key={project.title}>
-              <a className="new-project__visual" href={project.live || project.link} target="_blank" rel="noreferrer" aria-label={`Open ${project.title}`}>
+              <a className="new-project__visual" href={project.live || project.link || '#work'} target="_blank" rel="noreferrer" aria-label={`Open ${project.title}`}>
                 {project.media ? <img src={project.media} alt={`${project.title} project preview`} loading="lazy" /> : <div className="new-project__placeholder"><span>CRM</span><span>LEADS</span><span>TEAM</span></div>}
                 <span className="new-project__open"><ArrowUpRight /></span>
               </a>
               <div className="new-project__meta"><span>0{i + 1} / CASE STUDY</span><span>{project.badge || 'PRODUCT BUILD'}</span></div>
               <h3>{project.title}</h3><p>{project.desc}</p>
-              {project.caseStudy && (
-                <details className="new-project__case-study">
-                  <summary>Read the project breakdown <span aria-hidden="true">+</span></summary>
-                  <p><b>Context:</b> {project.caseStudy.context}</p>
-                  <p><b>Build:</b> {project.caseStudy.build}</p>
-                  <p><b>Delivered:</b> {project.caseStudy.delivered}</p>
-                </details>
-              )}
+              {project.caseStudy && <details className="new-project__case-study"><summary>Read the project breakdown <span aria-hidden="true">+</span></summary><p><b>Context:</b> {project.caseStudy.context}</p><p><b>Build:</b> {project.caseStudy.build}</p><p><b>Delivered:</b> {project.caseStudy.delivered}</p></details>}
               <div className="new-project__tags">{project.tech.slice(0, 4).map((t) => <span key={t}>{t}</span>)}</div>
             </article>
           ))}
@@ -127,16 +112,12 @@ function Approach() {
     ['03', 'Build, test, refine', 'You see progress in stages and can give feedback as we go.'],
     ['04', 'Launch with confidence', 'Your system goes live with a clear handover and next steps.'],
   ];
-  return (
-    <section className="new-approach"><div className="container"><div className="new-approach__head"><span className="new-label">A CLEAR WAY OF WORKING</span><h2>Simple process.<br /><em>Thoughtful execution.</em></h2><p>Whether it is a website or a connected operations system, you know what is happening at every step.</p></div><div className="new-steps">{steps.map(([n, title, desc]) => <div className="new-step" key={n}><span>{n}</span><h3>{title}</h3><p>{desc}</p></div>)}</div></div></section>
-  );
+  return <section className="new-approach"><div className="container"><div className="new-approach__head"><span className="new-label">A CLEAR WAY OF WORKING</span><h2>Simple process.<br /><em>Thoughtful execution.</em></h2><p>Whether it is a website or a connected operations system, you know what is happening at every step.</p></div><div className="new-steps">{steps.map(([n, title, desc]) => <div className="new-step" key={n}><span>{n}</span><h3>{title}</h3><p>{desc}</p></div>)}</div></div></section>;
 }
 
 function AboutAndContact() {
   const current = experience.find((e) => e.kind === 'work' && e.current);
-  return (
-    <section className="new-about"><div className="container new-about__grid"><img className="new-about__mark" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><div><span className="new-label">A LITTLE ABOUT ME</span><h2>Builder mindset.<br /><em>Business first.</em></h2><p>I'm Sahil, a developer working across no-code platforms, frontend engineering and workflow automation. At {current?.org || 'VR Automations'}, I turn business requirements into portals, internal tools and connected workflows. I care about making the result useful, maintainable and easy for a team to run.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make work<br />flow better.</h3><Link to="/contact" className="new-button">Tell me what you need <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>
-  );
+  return <section className="new-about"><div className="container new-about__grid"><img className="new-about__mark" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><div><span className="new-label">A LITTLE ABOUT ME</span><h2>Builder mindset.<br /><em>Business first.</em></h2><p>I'm Sahil, a developer working across no-code platforms, frontend engineering and workflow automation. At {current?.org || 'VR Automations'}, I turn business requirements into portals, internal tools and connected workflows. I care about making the result useful, maintainable and easy for a team to run.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make work<br />flow better.</h3><Link to="/contact" className="new-button">Tell me what you need <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>;
 }
 
 export default function Home() {
