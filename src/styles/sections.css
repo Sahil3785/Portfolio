@@ -2373,7 +2373,7 @@
   opacity: 0;
   transform: translateY(55%) rotate(2deg);
   transition: opacity 500ms ease, transform 650ms cubic-bezier(.2,.75,.25,1);
-  white-space: nowrap;
+  white-space: normal;
   pointer-events: none;
 }
 .new-hero__copy .rot__item.is-on {
