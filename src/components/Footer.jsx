@@ -61,7 +61,7 @@ export default function Footer() {
       <div className="container">
         {path !== '/contact' && (
           <div className="footer__top">
-            <p className="footer__ask">Have a business process you want to improve?</p>
+            <p className="footer__ask">Have a workflow that needs fixing?</p>
             <Magnetic>
               <Link to="/contact" className="btn btn--primary">
                 <RollLabel>Start a project</RollLabel>
@@ -124,7 +124,7 @@ export default function Footer() {
 
         <div className="footer__bottom">
           <span>
-            &copy; {new Date().getFullYear()} {profile.name}. Building useful digital systems.
+            &copy; {new Date().getFullYear()} {profile.name}. Crafting efficient digital futures.
           </span>
           <button type="button" className="footer__top-btn" onClick={() => scrollToY(0)}>
             Back to top
