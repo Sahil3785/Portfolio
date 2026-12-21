@@ -1,11 +1,3 @@
 import Contact from '../components/Contact';
 import Faq from '../components/Faq';
-
-export default function ContactPage() {
-  return (
-    <>
-      <Contact />
-      <Faq />
-    </>
-  );
-}
+export default function ContactPage(){return <div className="portfolio-page contact-page"><Contact/><section className="contact-expectations"><div className="container"><span className="portfolio-eyebrow">WHAT HAPPENS NEXT</span><div className="contact-expectations__grid"><article><b>01</b><h2>I review the brief</h2><p>I look at your goals, current tools and the problem you want to solve.</p></article><article><b>02</b><h2>We clarify the scope</h2><p>We align on the first useful version, key features and a sensible timeline.</p></article><article><b>03</b><h2>You get a clear next step</h2><p>You receive a practical direction before committing to a build.</p></article></div></div></section><Faq/></div>}
