@@ -37,7 +37,7 @@ function setMeta(path) {
   const title = page ? page.title : 'Page not found | Sahil';
   const description = page ? page.description : pages[0].description;
   const canonicalPath = path === '/' ? '/' : (path.endsWith('/') && path !== '/' ? path.slice(0, -1) : path);
-  const url = `https://buildwithsahil.me${canonicalPath}`;
+  const url = `https://www.buildwithsahil.me${canonicalPath}`;
   document.title = title;
 
   const setMetaTag = (selector, attribute, key, value) => {
