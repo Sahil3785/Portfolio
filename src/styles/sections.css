@@ -2267,3 +2267,25 @@
 @media (max-width:1099px) { .hero__inner{grid-template-columns:minmax(0,1fr)} .hero__title{max-width:12ch} .hero__panel-wrap{max-width:720px;width:100%;margin-inline:auto} }
 @media (max-width:640px) { .hero{padding-top:calc(var(--nav-h) + 28px)} .hero__title{font-size:clamp(3rem,14vw,4.5rem)} .hero__panel-wrap{padding:34px 4px 44px} .hero__float-card--top{right:-2px} .hero__float-card--bottom{left:-2px} .hero__float-card{padding:8px 10px} .hero__float-card small{font-size:.6rem} .hero__float-card i{display:none} }
 @media (prefers-reduced-motion:reduce) { .hero__float-card{animation:none} }
+
+
+/* Conversion-focused homepage refinements */
+.hero__title { max-width: 12.5ch; }
+.hero__intro { max-width: 48ch; }
+.hero__proof { max-width: 42ch; }
+.hero__visual-label { letter-spacing: .055em; }
+.hero__graph-card { overflow: hidden; }
+.hero__float-card { max-width: calc(100% - 12px); }
+.hero__float-card--top { right: -4px; }
+.hero__float-card--bottom { left: -12px; }
+.hero__float-card i,.hero__float-card em { letter-spacing: .04em; }
+.featured { padding-top: clamp(76px, 10vw, 132px); }
+.featured__grid { align-items: stretch; }
+.project { height: 100%; }
+.project__body { height: 100%; display: flex; flex-direction: column; justify-content: space-between; }
+.project__links { margin-top: 28px; }
+@media (max-width: 640px) {
+  .hero__title { max-width: 11.5ch; }
+  .hero__float-card--bottom { left: 0; }
+  .hero__float-card--top { right: 0; }
+}
