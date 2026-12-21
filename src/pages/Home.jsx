@@ -33,9 +33,9 @@ function NewHero() {
         <div className="new-hero__eyebrow"><span /> INDEPENDENT DEVELOPER & AUTOMATION BUILDER <span className="new-hero__location">BASED IN INDIA · WORKING WORLDWIDE</span></div>
         <div className="new-hero__grid">
           <div className="new-hero__copy">
-            <p className="new-hero__kicker">YOUR BUSINESS, WITH LESS BUSYWORK.</p>
-            <h1>Build a business<br /><em>that runs</em> smoother.</h1>
-            <p className="new-hero__lede">I design and build the websites, portals, CRMs and automations that help small teams spend less time managing tools—and more time moving forward.</p>
+            <p className="new-hero__kicker">WEBSITES · BUSINESS TOOLS · AUTOMATION</p>
+            <h1>Make work<br /><em>flow better.</em></h1>
+            <p className="new-hero__lede">I build websites, client portals, CRMs and automations that bring your everyday business work into one clear, connected system.</p>
             <div className="new-hero__actions"><Link to="/contact" className="new-button">Discuss your project <ArrowUpRight /></Link><Link to="/work" className="new-text-link">Explore selected work <ArrowRight /></Link></div>
             <div className="new-hero__trust"><img className="new-hero__avatar" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><span><b>Hey, I'm Sahil.</b><small>Web · No-code · Automation</small></span><span className="new-hero__trust-divider" /><span className="new-hero__availability"><i /> Available for select projects</span></div>
           </div>
@@ -51,7 +51,7 @@ function CapabilitySection() {
   return (
     <section className="new-capabilities">
       <div className="container">
-        <div className="new-section-intro"><div><span className="new-label">WHAT I CAN BUILD</span><h2>Good work starts<br />with the <em>right system.</em></h2></div><p>Not another collection of disconnected tools. A practical setup shaped around how your business actually works.</p></div>
+        <div className="new-section-intro"><div><span className="new-label">WHAT I CAN BUILD</span><h2>Tools that work<br /><em>better together.</em></h2></div><p>From your first customer enquiry to the work that happens behind the scenes, every part should work together.</p></div>
         <div className="new-service-list">
           {services.map((service, i) => (
             <Link to="/services" key={service.id} className="new-service-row">
@@ -69,7 +69,7 @@ function SelectedWork() {
   return (
     <section className="new-work">
       <div className="container">
-        <div className="new-section-intro new-section-intro--work"><div><span className="new-label">SELECTED WORK / 2025—26</span><h2>Built to solve<br /><em>real problems.</em></h2></div><p>From business operations to multi-platform applications—each build starts with a real use case.</p></div>
+        <div className="new-section-intro new-section-intro--work"><div><span className="new-label">SELECTED WORK / 2025—26</span><h2>Real projects.<br /><em>Practical outcomes.</em></h2></div><p>A look at the websites, internal tools and connected systems built to solve specific business needs.</p></div>
         <div className="new-project-grid">
           {featured.map((project, i) => (
             <article className={`new-project new-project--${i + 1}`} key={project.title}>
@@ -97,14 +97,14 @@ function Approach() {
     ['04', 'Launch with confidence', 'Your system goes live with a clear handover and next steps.'],
   ];
   return (
-    <section className="new-approach"><div className="container"><div className="new-approach__head"><span className="new-label">A CLEAR WAY OF WORKING</span><h2>Simple process.<br /><em>Thoughtful execution.</em></h2><p>Whether it is a website or a connected operations system, you know what is happening at every step.</p></div><div className="new-steps">{steps.map(([n, title, desc]) => <div className="new-step" key={n}><span>{n}</span><h3>{title}</h3><p>{desc}</p></div>)}</div></div></section>
+    <section className="new-approach"><div className="container"><div className="new-approach__head"><span className="new-label">A CLEAR WAY OF WORKING</span><h2>Clear steps.<br /><em>No guesswork.</em></h2><p>You stay in the loop from the first conversation to launch, with clear milestones and room to review the work.</p></div><div className="new-steps">{steps.map(([n, title, desc]) => <div className="new-step" key={n}><span>{n}</span><h3>{title}</h3><p>{desc}</p></div>)}</div></div></section>
   );
 }
 
 function AboutAndContact() {
   const current = experience.find((e) => e.kind === 'work' && e.current);
   return (
-    <section className="new-about"><div className="container new-about__grid"><img className="new-about__mark" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><div><span className="new-label">A LITTLE ABOUT ME</span><h2>Builder mindset.<br /><em>Business first.</em></h2><p>I'm Sahil, a developer working across no-code platforms, frontend engineering and workflow automation. At {current?.org || 'VR Automations'}, I turn business requirements into portals, internal tools and connected workflows. I care about making the result useful, maintainable and easy for a team to run.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make work<br />flow better.</h3><Link to="/contact" className="new-button">Tell me what you need <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>
+    <section className="new-about"><div className="container new-about__grid"><img className="new-about__mark" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><div><span className="new-label">A LITTLE ABOUT ME</span><h2>I build for people,<br /><em>not just screens.</em></h2><p>I'm Sahil, a web and automation developer working across no-code platforms, frontend development and business systems. At {current?.org || 'VR Automations'}, I turn day-to-day business needs into practical portals, internal tools and connected workflows—built to be useful, reliable and straightforward to manage.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make your<br />next idea work.</h3><Link to="/contact" className="new-button">Tell me about your project <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>
   );
 }
 
