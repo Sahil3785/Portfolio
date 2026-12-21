@@ -38,6 +38,7 @@ function setMeta(path) {
   const description = page ? page.description : pages[0].description;
   const canonicalPath = path === '/' ? '/' : (path.endsWith('/') && path !== '/' ? path.slice(0, -1) : path);
   const url = `https://www.buildwithsahil.me${canonicalPath}`;
+  const image = 'https://www.buildwithsahil.me/img/sahil.jpg';
   document.title = title;
 
   const setMetaTag = (selector, attribute, key, value) => {
@@ -51,11 +52,16 @@ function setMeta(path) {
   };
 
   setMetaTag('meta[name="description"]', 'name', 'description', description);
+  setMetaTag('meta[name="robots"]', 'name', 'robots', page ? 'index,follow,max-image-preview:large' : 'noindex,follow');
+  setMetaTag('meta[property="og:type"]', 'property', 'og:type', 'website');
   setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
   setMetaTag('meta[property="og:description"]', 'property', 'og:description', description);
   setMetaTag('meta[property="og:url"]', 'property', 'og:url', url);
+  setMetaTag('meta[property="og:image"]', 'property', 'og:image', image);
+  setMetaTag('meta[name="twitter:card"]', 'name', 'twitter:card', 'summary_large_image');
   setMetaTag('meta[name="twitter:title"]', 'name', 'twitter:title', title);
   setMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', description);
+  setMetaTag('meta[name="twitter:image"]', 'name', 'twitter:image', image);
 
   let canonical = document.head.querySelector('link[rel="canonical"]');
   if (!canonical) {
@@ -64,6 +70,23 @@ function setMeta(path) {
     document.head.appendChild(canonical);
   }
   canonical.href = url;
+
+  let structured = document.head.querySelector('#page-structured-data');
+  if (!structured) {
+    structured = document.createElement('script');
+    structured.id = 'page-structured-data';
+    structured.type = 'application/ld+json';
+    document.head.appendChild(structured);
+  }
+  structured.textContent = JSON.stringify({
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url,
+    isPartOf: { '@type': 'WebSite', name: 'Build with Sahil', url: 'https://www.buildwithsahil.me/' },
+    about: { '@type': 'Person', name: 'Sahil', jobTitle: 'Web, No-code & Automation Developer', url: 'https://www.buildwithsahil.me/about' },
+  });
 }
 
 export default function App() {

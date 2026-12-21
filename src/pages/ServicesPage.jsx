@@ -141,9 +141,10 @@ export default function ServicesPage() {
   }, []);
 
   return (
-    <>
+    <div className="portfolio-page services-page">
       <PageHeader page={pageFor('/services')} />
       <ServiceTabs />
+      <section className="service-proof"><div className="container service-proof__grid"><div><span className="portfolio-eyebrow">ONE CONNECTED TOOLKIT</span><h2>Choose the right piece.<br /><em>Connect the rest.</em></h2></div><p>Start with the part creating the most friction today. The system can grow later without forcing your team to replace everything at once.</p><div className="service-proof__facts"><span><b>05</b> core capabilities</span><span><b>08</b> public project examples</span><span><b>03</b> delivery surfaces: web, mobile, desktop</span></div></div></section>
       {services.map((s, i) => (
         <ServiceDetail key={s.id} service={s} index={i} />
       ))}
@@ -153,10 +154,11 @@ export default function ServicesPage() {
         lede="Clear steps from first message to launch, so you always know what happens next."
         steps={engagement}
       />
+      <section className="scope-guide"><div className="container scope-guide__grid"><div><span className="portfolio-eyebrow">SCOPE BEFORE ESTIMATE</span><h2>Clear scope.<br /><em>Fair estimate.</em></h2><p>Project cost depends on the workflows, roles, integrations and level of polish involved—not just the number of screens.</p></div><ul><li><b>01 / Discovery</b><span>Understand the current process and desired outcome.</span></li><li><b>02 / Scope</b><span>Agree the core features, integrations and what can wait.</span></li><li><b>03 / Estimate</b><span>Set a realistic timeline and budget against the agreed scope.</span></li></ul></div></section>
       <Calculator />
       <Faq />
       <CtaBand />
       <NextPage current="/services" />
-    </>
+    </div>
   );
 }

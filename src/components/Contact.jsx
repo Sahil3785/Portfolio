@@ -36,6 +36,7 @@ export default function Contact() {
             className="section-title contact__title"
             lines={["Tell me what's", 'slowing your', 'team down.']}
           />
+          <p className="contact__response-note" data-reveal style={{ '--d': '0.12s' }}>A useful first message is enough. You do not need a technical specification to get started.</p>
           <p className="lede" data-reveal style={{ '--d': '0.15s' }}>
             Pick what you need, tell me about your tools, and I'll come back with a clear plan. Frontends, websites,
             automations, no-code platforms or database work.

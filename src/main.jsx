@@ -8,6 +8,7 @@ import './styles/sections.css';
 import './styles/pages.css';
 import './styles/motion.css';
 import './styles/productive.css';
+import './styles/portfolio-polish.css';
 
 // Reveal styles only hide content once we know JavaScript is running.
 document.documentElement.classList.replace('no-js', 'js');
