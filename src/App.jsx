@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Cursor from './components/Cursor';
 import Footer from './components/Footer';
 import Nav from './components/Nav';
@@ -141,6 +142,7 @@ export default function App() {
 
       <Footer key={`footer-${shown}`} />
       <QuickDock />
+      <Analytics />
     </>
   );
 }
