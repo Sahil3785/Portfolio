@@ -1,5 +1,4 @@
 import Hero from '../components/Hero';
-import Busywork from '../components/motion/Busywork';
 import Calculator from '../components/Calculator';
 import { ArrowRight, Bolt, Cap } from '../components/Icons';
 import NextPage from '../components/NextPage';
@@ -23,8 +22,8 @@ function FeaturedWork() {
         </div>
         <div className="featured__grid">
           {projects
-            .filter((p) => p.title !== spotlight.title)
-            .slice(0, 2)
+            .filter((p) => ['Company CRM', 'Quotation Generator'].includes(p.title))
+            .sort((a, b) => ['Company CRM', 'Quotation Generator'].indexOf(a.title) - ['Company CRM', 'Quotation Generator'].indexOf(b.title))
             .map((p, i) => (
               <div key={p.title} data-reveal style={{ '--d': `${i * 0.1}s` }}>
                 <Project project={p} headingLevel="h3" />
@@ -88,7 +87,6 @@ export default function Home({ ready }) {
       <Stream />
       <Services />
       <Spotlight />
-      <Busywork />
       <Calculator />
       <FeaturedWork />
       <AboutTeaser />
