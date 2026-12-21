@@ -67,6 +67,10 @@ export default function Hero({ ready }) {
           <p className="hero__intro hero__fade" style={{ '--d': '0.55s' }}>
             {hero.intro}
           </p>
+          <div className="hero__proof hero__fade" style={{ '--d': '0.62s' }}>
+            <span className="hero__proof-mark" aria-hidden="true">✳</span>
+            <span>From scattered tools to one connected business system.</span>
+          </div>
 
           <div className="hero__actions hero__fade" style={{ '--d': '0.7s' }}>
             <Magnetic>
@@ -99,7 +103,20 @@ export default function Hero({ ready }) {
         <div className="hero__panel-wrap" ref={panelRef}>
           <div className="hero__panel" ref={targetRef}>
             <div className="hero__panel-glow" aria-hidden="true" />
-            <WorkflowGraph flow={HERO_FLOW} active={ready} />
+            <div className="hero__visual-label"><span className="hero__visual-dot" /> A connected business, at work</div>
+            <div className="hero__graph-card">
+              <WorkflowGraph flow={HERO_FLOW} active={ready} title="your-business-system.flow" />
+            </div>
+            <div className="hero__float-card hero__float-card--top">
+              <span className="hero__float-icon">↗</span>
+              <span><b>Lead captured</b><small>Automatically added to CRM</small></span>
+              <i>JUST NOW</i>
+            </div>
+            <div className="hero__float-card hero__float-card--bottom">
+              <span className="hero__float-icon hero__float-icon--violet">✦</span>
+              <span><b>Workflow connected</b><small>Website · CRM · WhatsApp</small></span>
+              <em>LIVE</em>
+            </div>
           </div>
         </div>
       </div>
