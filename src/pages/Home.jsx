@@ -1,14 +1,13 @@
 import Hero from '../components/Hero';
-import Busywork from '../components/motion/Busywork';
 import Calculator from '../components/Calculator';
-import { ArrowRight, Bolt, Cap } from '../components/Icons';
+import { ArrowRight, Bolt } from '../components/Icons';
 import NextPage from '../components/NextPage';
 import Services from '../components/Services';
 import Spotlight from '../components/Spotlight';
 import Stream from '../components/Stream';
 import { MaskLines } from '../components/UI';
 import { Project } from '../components/Work';
-import { experience, profile, projects, spotlight } from '../data/content';
+import { experience, profile, projects } from '../data/content';
 import { Link } from '../lib/router';
 
 function FeaturedWork() {
@@ -23,8 +22,8 @@ function FeaturedWork() {
         </div>
         <div className="featured__grid">
           {projects
-            .filter((p) => p.title !== spotlight.title)
-            .slice(0, 2)
+            .filter((p) => ['Company CRM', 'Quotation Generator'].includes(p.title))
+            .sort((a, b) => ['Company CRM', 'Quotation Generator'].indexOf(a.title) - ['Company CRM', 'Quotation Generator'].indexOf(b.title))
             .map((p, i) => (
               <div key={p.title} data-reveal style={{ '--d': `${i * 0.1}s` }}>
                 <Project project={p} headingLevel="h3" />
@@ -38,7 +37,6 @@ function FeaturedWork() {
 
 function AboutTeaser() {
   const current = experience.find((e) => e.kind === 'work' && e.current);
-  const school = experience.find((e) => e.kind === 'education');
   return (
     <section className="teaser" aria-labelledby="teaser-title">
       <div className="container teaser__grid">
@@ -54,18 +52,11 @@ function AboutTeaser() {
               <Bolt /> {current.org}
             </span>
           )}
-          {school && (
-            <span className="float-chip float-chip--b">
-              <Cap /> {school.org}
-            </span>
-          )}
         </div>
         <div className="teaser__copy">
           <MaskLines id="teaser-title" className="section-title" lines={["Hi, I'm Sahil."]} />
           <p className="lede" data-reveal style={{ '--d': '0.15s' }}>
-            {current ? `${current.title} at ${current.org}` : profile.role}
-            {school ? `, and a ${school.title} student at ${school.org}. ` : '. '}
-            I build the automation that runs behind the scenes, and the frontends people actually see.
+            {current ? `${current.title} at ${current.org}` : profile.role}. I build client portals, internal tools and workflow automations, combining no-code speed with custom development when a project needs more flexibility.
           </p>
           <div className="teaser__actions" data-reveal style={{ '--d': '0.25s' }}>
             <Link to="/about" className="btn btn--ghost">
@@ -88,7 +79,6 @@ export default function Home({ ready }) {
       <Stream />
       <Services />
       <Spotlight />
-      <Busywork />
       <Calculator />
       <FeaturedWork />
       <AboutTeaser />

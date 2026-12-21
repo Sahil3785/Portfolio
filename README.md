@@ -1,6 +1,6 @@
 # buildwithsahil
 
-Portfolio for Sahil, no-code, automation and frontend developer. React + Vite, with no UI, routing or animation libraries: every effect is hand-written CSS and a small motion module, so the bundle stays light.
+Business-focused portfolio for Sahil: websites, client portals, CRMs, no-code platforms and workflow automation. React + Vite, with no UI, routing or animation libraries: every effect is hand-written CSS and a small motion module, so the bundle stays light.
 
 Live: https://buildwithsahil.me
 
@@ -19,7 +19,7 @@ Requires Node 18 or newer.
 
 | URL           | Page       | What is on it |
 | ------------- | ---------- | ------------- |
-| `/`           | Home       | Rotating-service hero with live workflow and particles, service cards, featured project spotlight, busywork scroll scene, savings calculator, featured work, intro |
+| `/`           | Home       | Business-outcome hero with a workflow visual, service cards, featured project spotlight, automation savings calculator, selected business projects and intro |
 | `/services`   | Services   | Sticky service tabs, a detailed section per service (what you get, tools, animated preview), project process, calculator, FAQ, call to action |
 | `/work`       | Work       | Featured project spotlight, filter by service, pinned sideways scroll through projects, GitHub repos |
 | `/about`      | About      | Portrait, scroll-lit statement, focus areas, code card, "How I work" |
