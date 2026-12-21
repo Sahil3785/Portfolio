@@ -20,7 +20,7 @@ export default function ChaosField({ targetRef, active }) {
     const host = canvas && canvas.parentElement;
     if (!canvas || !host) return;
     const ctx = canvas.getContext('2d');
-    const dpr = Math.min(2, window.devicePixelRatio || 1);
+    const dpr = Math.min(1.5, window.devicePixelRatio || 1);
 
     let W = 0;
     let H = 0;
@@ -103,7 +103,7 @@ export default function ChaosField({ targetRef, active }) {
     };
 
     measure();
-    const count = W < 700 ? 50 : 90;
+    const count = W < 700 ? 24 : 48;
     particles = Array.from({ length: count }, (_, i) => {
       const p = { c: COLORS[i % COLORS.length] };
       spawn(p, true);
@@ -118,6 +118,10 @@ export default function ChaosField({ targetRef, active }) {
     const frame = (now) => {
       if (!visible || document.hidden) {
         running = false;
+        return;
+      }
+      if (now - last < 1000 / 40) {
+        raf = requestAnimationFrame(frame);
         return;
       }
       const dt = Math.min(48, now - last);
