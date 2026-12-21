@@ -43,7 +43,9 @@ export default function BriefBuilder() {
   });
   const [tools, setTools] = useState([]);
   const [size, setSize] = useState('');
+  const [budget, setBudget] = useState('');
   const [timeline, setTimeline] = useState('');
+  const [company, setCompany] = useState('');
   const [name, setName] = useState('');
   const [email, setEmail] = useState('');
   const [message, setMessage] = useState(() => {
@@ -64,7 +66,9 @@ export default function BriefBuilder() {
     `Services: ${serviceNames.join(', ') || 'Not chosen yet'}`,
     tools.length ? `Tools we use: ${tools.join(', ')}` : '',
     size ? `Project size: ${size}` : '',
+    budget ? `Budget range: ${budget}` : '',
     timeline ? `Timeline: ${timeline}` : '',
+    company ? `Business / website: ${company}` : '',
     message ? `Details: ${message}` : '',
   ]
     .filter(Boolean)
@@ -109,6 +113,8 @@ export default function BriefBuilder() {
     data.append('services', serviceNames.join(', '));
     data.append('tools', tools.join(', '));
     data.append('project_size', size);
+    data.append('budget_range', budget);
+    data.append('company_or_website', company);
     data.append('timeline', timeline);
     data.append('message', message);
     if (e.currentTarget.botcheck?.checked) {
@@ -185,6 +191,11 @@ export default function BriefBuilder() {
               <Chips options={briefOptions.size} value={size} multi={false} onToggle={(v) => setSize(v === size ? '' : v)} name="Project size" />
             </fieldset>
             <fieldset className="bb__set">
+              <legend>What budget range have you set aside?</legend>
+              <p className="bb__hint">Optional. This helps me suggest a sensible scope; you can choose “Not sure yet”.</p>
+              <Chips options={briefOptions.budget} value={budget} multi={false} onToggle={(v) => setBudget(v === budget ? '' : v)} name="Budget range" />
+            </fieldset>
+            <fieldset className="bb__set">
               <legend>When do you want to start?</legend>
               <Chips
                 options={briefOptions.timeline}
@@ -199,6 +210,10 @@ export default function BriefBuilder() {
 
         {step === 2 && (
           <>
+            <div className="field">
+              <label htmlFor="bb-company">Business name or website <span>(optional)</span></label>
+              <input id="bb-company" autoComplete="organization" value={company} onChange={(e) => setCompany(e.target.value)} placeholder="Company name or website URL" />
+            </div>
             <div className="form__row">
               <div className="field">
                 <label htmlFor="bb-name">Full name</label>
@@ -246,6 +261,7 @@ export default function BriefBuilder() {
             </li>
           ))}
           {size && <li className="bb__tag">{size}</li>}
+          {budget && <li className="bb__tag">{budget}</li>}
           {timeline && <li className="bb__tag">{timeline}</li>}
         </ul>
       </div>

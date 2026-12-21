@@ -58,6 +58,7 @@ export const projects = [
     badge: 'Featured · Web + Android + Windows',
     tech: ['React', 'Supabase', 'Capacitor', 'Electron'],
     desc: 'A complete school system from one codebase: a public website for results, UPI fees and admissions, an Android app for teachers and a Windows app for the office, all on one Supabase database.',
+    caseStudy: { context: 'School operations needed to cover public information, fee activity, teacher workflows and office administration.', build: 'A shared application and Supabase database, with a public website, an Android app for teachers and a Windows app for office staff.', delivered: 'Results, admissions and UPI fee flows on the website; staff tools for marks, enrolment, fee collection and office work.' },
     live: 'https://ashaadeep.vercel.app',
     link: 'https://github.com/Sahil3785/Ashaadeep',
     services: ['websites', 'frontend', 'database'],
@@ -79,6 +80,7 @@ export const projects = [
     badge: 'Business operations · Live demo',
     tech: ['Next.js', 'Supabase', 'TypeScript'],
     desc: 'A CRM with separate admin, HR and employee portals: lead pipeline, call logs, attendance, tasks, tickets and documents. Try it live with the one-click demo logins.',
+    caseStudy: { context: 'Business teams needed role-specific access to leads and day-to-day employee operations.', build: 'A CRM with separate admin, HR and employee experiences backed by Supabase.', delivered: 'Lead pipeline, call logs, attendance, tasks, tickets and document workflows, with a live demo.' },
     live: 'https://startup-squad-crm.vercel.app',
     link: 'https://github.com/Sahil3785/crm-web-application',
     services: ['frontend', 'database'],
@@ -90,6 +92,7 @@ export const projects = [
     badge: 'Sales workflow · Live demo',
     tech: ['Next.js', 'Airtable', 'jsPDF'],
     desc: 'Builds GST-ready quotations with auto-numbering, a client list stored in Airtable and one-click PDF export, built for a live trading business.',
+    caseStudy: { context: 'A trading business needed a repeatable way to prepare and issue quotations.', build: 'A quotation workflow connected to Airtable for client records and jsPDF for document generation.', delivered: 'GST-ready quotations, automatic numbering, reusable client details and one-click PDF export.' },
     live: 'https://quotation-generator-phi.vercel.app',
     link: 'https://github.com/Sahil3785/Quotation-Generator',
     services: ['frontend', 'database'],
@@ -100,6 +103,7 @@ export const projects = [
     title: 'LibraryOS',
     tech: ['Next.js', 'Supabase', 'PWA'],
     desc: 'An installable library management app with barcode book entry, device session control and automated due-date email reminders on a schedule.',
+    caseStudy: { context: 'Library records and due-date follow-ups needed a structured, installable workflow.', build: 'A Next.js and Supabase application with PWA support and scheduled reminder automation.', delivered: 'Barcode book entry, device session control and automated due-date email reminders.' },
     link: 'https://github.com/Sahil3785/Library-system',
     services: ['frontend', 'database', 'automation'],
     preview: 'portal',
@@ -266,7 +270,7 @@ export const pages = [
     label: 'Services',
     nav: true,
     title: 'Services | Sahil',
-    description: 'Business websites, custom dashboards, client portals, CRM systems and workflow automation built around how your team works.',
+    description: 'Explore business websites, custom dashboards, client portals, CRM systems and workflow automation—see who each service helps, what is included and how to start.',
     lines: ['Business systems', 'built around you.'],
     lede: 'From a polished website to the systems behind daily operations, build only what your business needs — and connect it all when you are ready.',
   },
@@ -275,7 +279,7 @@ export const pages = [
     label: 'Work',
     nav: true,
     title: 'Work | Sahil',
-    description: 'Selected work across business CRMs, quotation workflows, client portals, custom apps and automation systems.',
+    description: 'Project breakdowns across business CRMs, quotation workflows, client portals, custom apps and automation systems, including the context and what was delivered.',
     lines: ['Selected work'],
     lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.',
   },
@@ -309,7 +313,7 @@ export const pages = [
     path: '/contact',
     label: 'Contact',
     title: 'Start a project | Sahil',
-    description: 'Tell Sahil what your business needs. Share a project brief for a website, portal, CRM or automation and get a clear next step.',
+    description: 'Tell Sahil what your business needs. Share your project type, budget range and goals for a website, portal, CRM or automation.',
   },
 ];
 
@@ -323,6 +327,8 @@ export const services = [
     glyph: 'layout',
     title: 'Web apps & dashboards',
     short: 'Custom tools that make day-to-day operations easier.',
+    bestFor: 'Teams replacing scattered spreadsheets, manual tracking or disconnected internal tools.',
+    outcome: 'A single workspace for the people, data and tasks involved in daily operations.',
     text: 'Dashboards, internal tools and web apps with a clean component system, responsive layouts and smooth interactions, wired to your APIs. When your team needs it on a phone or a PC, the same code ships as an Android or Windows app.',
     deliverables: [
       'Responsive React or Next.js app',
@@ -339,6 +345,8 @@ export const services = [
     glyph: 'flow',
     title: 'Workflow automation',
     short: 'Move repetitive tasks out of inboxes and spreadsheets.',
+    bestFor: 'Teams repeatedly copying information, chasing updates or sending the same follow-ups.',
+    outcome: 'Connected workflows with clear triggers, useful alerts and fewer manual hand-offs.',
     text: 'n8n, make.com and trigger.dev workflows for lead handling, content publishing, WhatsApp chatbots and AI-assisted tasks, with retries and alerts built in.',
     deliverables: [
       'Mapped workflow with clear triggers',
@@ -355,6 +363,8 @@ export const services = [
     glyph: 'blocks',
     title: 'No-code platforms',
     short: 'Portals and internal tools, shipped fast.',
+    bestFor: 'Businesses that need customers or staff to securely access the right information and actions.',
+    outcome: 'A role-based portal your team can manage without relying on a developer for every small update.',
     text: 'Client portals, internal tools and admin panels in Softr and Airtable, backed by a proper database, so your team can change things without waiting on a developer.',
     deliverables: [
       'Portal or internal tool with user roles',
@@ -371,6 +381,8 @@ export const services = [
     glyph: 'db',
     title: 'Data & system integration',
     short: 'Keep business information connected across your tools.',
+    bestFor: 'Teams whose customer, order or operational data is spread across multiple apps.',
+    outcome: 'More consistent records and dependable information flow between the tools you already use.',
     text: 'Supabase, Airtable and MongoDB set up properly and connected to your apps through REST APIs, webhooks and OAuth, with validation that keeps every record consistent.',
     deliverables: [
       'Schema and data model',
@@ -387,6 +399,8 @@ export const services = [
     glyph: 'globe',
     title: 'Business websites',
     short: 'Fast, clear websites built to turn visits into enquiries.',
+    bestFor: 'Businesses that need a credible online presence and a clearer path from visit to enquiry.',
+    outcome: 'A responsive website with clear messaging, useful calls to action and enquiry capture.',
     text: 'Landing pages, business websites and Shopify stores that load fast, look sharp on every screen and are easy for you to update. Built in Framer or Squarespace when you want to edit it yourself, or in code when you need more.',
     deliverables: [
       'Designed, responsive website',
@@ -441,6 +455,7 @@ export const faqs = [
 export const briefOptions = {
   tools: ['Google Sheets', 'Airtable', 'Softr', 'Supabase', 'Framer', 'Squarespace', 'Shopify', 'WhatsApp', 'Gmail', 'Notion', 'A CRM', 'Other'],
   size: ['A quick fix or small task', 'A complete project', 'Ongoing work', 'Not sure yet'],
+  budget: ['Under ₹15,000', '₹15,000–₹30,000', '₹30,000–₹60,000', '₹60,000+', 'Not sure yet'],
   timeline: ['As soon as possible', 'Within a month', 'Within 3 months', 'Flexible'],
 };
 
