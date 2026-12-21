@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Sahil',
-  role: 'Web & Automation Developer',
+  role: 'Web, No-code & Automation Developer',
   availability: 'Open to freelance projects',
   email: 'sahilsgt010@gmail.com',
   gmail: 'https://mail.google.com/mail/?view=cm&fs=1&to=sahilsgt010@gmail.com',
@@ -31,13 +31,13 @@ export const hero = {
 };
 
 export const statement =
-  'I build practical digital systems that make everyday business work easier. That can mean a website that brings in enquiries, a Softr portal that gives clients or employees the right information, or an n8n workflow that moves data between tools automatically. I work across no-code platforms and custom development, choosing the simplest reliable approach for the job. The goal is always the same: less manual effort, clearer processes and tools your team can actually use.';
+  'I work where no-code speed meets real engineering. Most days that means Softr and Airtable portals, Framer and Squarespace sites, and n8n workflows wired together with webhooks and REST APIs, so data moves between your tools without anyone copying it by hand. When a client needs more, I ship one codebase to the web, Android and Windows. And when something fails, the system should retry, log it, and recover on its own.';
 
 export const focus = [
-  'Business websites and portals built with Framer, Squarespace, Softr and Airtable',
-  'Workflow automation and integrations using n8n, Make.com, webhooks and APIs',
-  'Web, Android and desktop applications built around the same product',
-  'Custom applications with React, Next.js and Supabase',
+  'No-code platforms and websites with Softr, Airtable, Framer and Squarespace',
+  'Event-driven integration workflows with n8n, make.com and APIs',
+  'One codebase shipped to the web, Android and Windows',
+  'Full-stack apps with React, Next.js and Supabase',
 ];
 
 export const stream = [
@@ -259,57 +259,57 @@ export const pages = [
     label: 'Home',
     title: 'Sahil | Business Websites, Portals & Automation',
     description:
-      'Sahil builds business websites, client portals, CRM systems and workflow automations that help teams work more clearly and spend less time on repetitive tasks.',
+      'Build smarter business systems with Sahil: conversion-focused websites, custom portals, CRMs and workflow automation that connect your tools and reduce repetitive work.',
   },
   {
     path: '/services',
     label: 'Services',
     nav: true,
     title: 'Services | Sahil',
-    description: 'Websites, client portals, dashboards, CRM systems and workflow automation designed around your team and day-to-day processes.',
-    lines: ['Digital systems', 'built around your business.'],
-    lede: 'Whether you need a better website, a client portal or a smoother internal process, I build the right pieces for your team and connect them where it makes sense.',
+    description: 'Business websites, custom dashboards, client portals, CRM systems and workflow automation built around how your team works.',
+    lines: ['Business systems', 'built around you.'],
+    lede: 'From a polished website to the systems behind daily operations, build only what your business needs — and connect it all when you are ready.',
   },
   {
     path: '/work',
     label: 'Work',
     nav: true,
     title: 'Work | Sahil',
-    description: 'A selection of business websites, portals, CRM tools, custom applications and workflow automations.',
+    description: 'Selected work across business CRMs, quotation workflows, client portals, custom apps and automation systems.',
     lines: ['Selected work'],
-    lede: 'Explore selected websites, business tools and automations, with a closer look at the problem each project was built to solve.',
+    lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.',
   },
   {
     path: '/about',
     label: 'About',
     nav: true,
     title: 'About | Sahil',
-    description: 'Meet Sahil: a web and automation developer building practical digital systems for businesses.',
-    lines: ['A developer who', 'thinks in systems.'],
-    lede: 'I bring together frontend development, no-code platforms and automation to build digital tools around real business needs—not technology for its own sake.',
+    description: 'Who Sahil is, how he works, and what he focuses on.',
+    lines: ['The person behind', 'the workflows.'],
+    lede: 'I combine practical business thinking with frontend development, no-code platforms and automation to make everyday work simpler.',
   },
   {
     path: '/experience',
     label: 'Experience',
     nav: true,
     title: 'Experience | Sahil',
-    description: 'Professional experience, selected responsibilities and education.',
-    lines: ['Experience across', 'digital products.'],
-    lede: 'A mix of professional experience in no-code development, software and automation, alongside my BCA studies.',
+    description: 'Roles, responsibilities and education.',
+    lines: ['Where I have', 'built things.'],
+    lede: 'Experience building client portals, business apps, websites and connected workflows, alongside a degree in computer applications.',
   },
   {
     path: '/skills',
     label: 'Toolkit',
     title: 'Toolkit | Sahil',
-    description: 'Platforms and technologies used to design, build and connect digital products.',
-    lines: ['Tools behind the work'],
-    lede: 'A practical mix of platforms, frameworks and integration tools selected to fit each project.',
+    description: 'The tools Sahil uses to build, connect and ship.',
+    lines: ['The toolkit'],
+    lede: 'What I reach for when a workflow needs to be built, connected or shipped.',
   },
   {
     path: '/contact',
     label: 'Contact',
     title: 'Start a project | Sahil',
-    description: 'Have a website, portal, CRM or automation project in mind? Share a few details and get a clear next step.',
+    description: 'Tell Sahil what your business needs. Share a project brief for a website, portal, CRM or automation and get a clear next step.',
   },
 ];
 
@@ -322,8 +322,8 @@ export const services = [
     cta: 'Plan a frontend build',
     glyph: 'layout',
     title: 'Web apps & dashboards',
-    short: 'Purpose-built dashboards and applications for the way your team works.',
-    text: 'I build responsive web apps, dashboards and internal tools that bring important tasks into one place. Interfaces connect to your APIs and data, with mobile or desktop versions where the project calls for them.',
+    short: 'Custom tools that make day-to-day operations easier.',
+    text: 'Dashboards, internal tools and web apps with a clean component system, responsive layouts and smooth interactions, wired to your APIs. When your team needs it on a phone or a PC, the same code ships as an Android or Windows app.',
     deliverables: [
       'Responsive React or Next.js app',
       'Optional Android and Windows builds',
@@ -338,8 +338,8 @@ export const services = [
     cta: 'Plan an automation',
     glyph: 'flow',
     title: 'Workflow automation',
-    short: 'Let routine work happen automatically, with people in control.',
-    text: 'I connect forms, CRMs, spreadsheets, messaging platforms and other business tools using n8n, Make.com, webhooks and APIs. Workflows can include validation, error handling and alerts so issues are easier to spot.',
+    short: 'Move repetitive tasks out of inboxes and spreadsheets.',
+    text: 'n8n, make.com and trigger.dev workflows for lead handling, content publishing, WhatsApp chatbots and AI-assisted tasks, with retries and alerts built in.',
     deliverables: [
       'Mapped workflow with clear triggers',
       'Production-ready workflows',
@@ -354,8 +354,8 @@ export const services = [
     cta: 'Plan a no-code platform',
     glyph: 'blocks',
     title: 'No-code platforms',
-    short: 'Give customers and teams one clear place to get things done.',
-    text: 'I create client portals, employee hubs and admin tools with Softr and Airtable, supported by structured data and role-based access. Your team gets a straightforward way to manage everyday information.',
+    short: 'Portals and internal tools, shipped fast.',
+    text: 'Client portals, internal tools and admin panels in Softr and Airtable, backed by a proper database, so your team can change things without waiting on a developer.',
     deliverables: [
       'Portal or internal tool with user roles',
       'Data model behind every screen',
@@ -370,8 +370,8 @@ export const services = [
     cta: 'Plan a database integration',
     glyph: 'db',
     title: 'Data & system integration',
-    short: 'Make sure the right information reaches the right place.',
-    text: 'I structure data in platforms such as Supabase and Airtable, then connect your applications through APIs and webhooks. The focus is dependable data flow, sensible access and fewer duplicate manual updates.',
+    short: 'Keep business information connected across your tools.',
+    text: 'Supabase, Airtable and MongoDB set up properly and connected to your apps through REST APIs, webhooks and OAuth, with validation that keeps every record consistent.',
     deliverables: [
       'Schema and data model',
       'Sync between your tools',
@@ -386,8 +386,8 @@ export const services = [
     cta: 'Plan a website',
     glyph: 'globe',
     title: 'Business websites',
-    short: 'A clear online presence that helps the right customers take action.',
-    text: 'I design responsive landing pages, business websites and Shopify storefronts with clear messaging, useful calls to action and an easy-to-manage setup. Build choices depend on the level of flexibility and control your project needs.',
+    short: 'Fast, clear websites built to turn visits into enquiries.',
+    text: 'Landing pages, business websites and Shopify stores that load fast, look sharp on every screen and are easy for you to update. Built in Framer or Squarespace when you want to edit it yourself, or in code when you need more.',
     deliverables: [
       'Designed, responsive website',
       'Framer, Squarespace or custom build',
@@ -403,33 +403,33 @@ export const serviceFor = (id) => services.find((s) => s.id === id);
 
 // How a project runs, shown on the Services page.
 export const engagement = [
-  { title: 'Tell me what you need', text: 'Share the goal, the current challenge and what a better result would look like.' },
-  { title: 'Agree on the approach', text: 'I map the pages, data and integrations, then recommend a practical build approach.' },
-  { title: 'Build and refine', text: 'I share progress in manageable stages so you can review the work and give feedback.' },
-  { title: 'Launch and hand it over', text: 'After launch, you get a clear walkthrough and the information needed to manage the system.' },
+  { title: 'Share your brief', text: 'Use the project planner or message me. Tell me what slows your team down.' },
+  { title: 'Plan the build', text: 'I map the workflow or pages, pick the right tools and send you a clear plan.' },
+  { title: 'Build and review', text: 'I build in stages, and you review each one before we move on.' },
+  { title: 'Launch and hand over', text: 'We go live, and you get notes so your team can run it with confidence.' },
 ];
 
 // Review these answers and edit them to match how you work.
 export const faqs = [
   {
-    q: 'Can you connect the tools we already use?',
-    a: 'In many cases, yes. I first look at the tools and how your team uses them, then check what can be connected through native integrations, APIs or webhooks.',
+    q: 'Can you work with the tools we already use?',
+    a: 'Usually, yes. Most projects start by connecting what you already have, like Google Sheets, Airtable, Shopify or WhatsApp, through APIs and webhooks.',
   },
   {
     q: 'Can you build in Framer, Squarespace or Softr?',
     a: 'Yes. I build websites in Framer and Squarespace and portals in Softr on top of Airtable, so you can edit text, images and records yourself after launch. If a project outgrows them, I extend it with code.',
   },
   {
-    q: 'Do I need technical knowledge to work with you?',
-    a: 'No. You can explain the business problem in everyday language. I will translate it into a proposed solution and keep the reviews focused on what the system should do.',
+    q: 'Do I need to know anything technical?',
+    a: 'No. Describe the work that eats your time and I will turn it into a plan. You review the result in plain language, not code.',
   },
   {
-    q: 'Will we be able to manage it after launch?',
-    a: 'Where practical, yes. I choose tools that suit the way your team needs to manage content and records, and provide a walkthrough so you know how to make routine updates.',
+    q: 'Can my team make changes after launch?',
+    a: 'That is the goal. No-code platforms and clear handover notes mean small edits do not need a developer.',
   },
   {
-    q: 'How do you handle automation errors?',
-    a: 'I add appropriate validation, error handling, retries and notifications based on the workflow. No automation is failure-proof, but issues should be visible and recoverable rather than silently ignored.',
+    q: 'What happens if an automation fails?',
+    a: 'Workflows are built with validation, retries and alerts, so failures are caught, retried and reported instead of silently lost.',
   },
   {
     q: 'How quickly will you reply?',

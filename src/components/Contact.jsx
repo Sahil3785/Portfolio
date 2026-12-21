@@ -34,10 +34,11 @@ export default function Contact() {
             as="h1"
             id="contact-title"
             className="section-title contact__title"
-            lines={['Have a project', 'to make better?']}
+            lines={["Tell me what's", 'slowing your', 'team down.']}
           />
           <p className="lede" data-reveal style={{ '--d': '0.15s' }}>
-            Tell me what you are trying to build or improve. Share the goal, the tools you use and the challenge you are facing; I will get back to you with a practical next step.
+            Pick what you need, tell me about your tools, and I'll come back with a clear plan. Frontends, websites,
+            automations, no-code platforms or database work.
           </p>
 
           <ul className="promises">
