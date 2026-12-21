@@ -1287,3 +1287,42 @@ ol {
   background: var(--sunset);
   box-shadow: 0 12px 30px -12px rgba(255, 94, 126, 0.55);
 }
+
+
+/* Sage / graphite visual language for the redesigned portfolio */
+:root {
+  --bg:#f3f4ee;
+  --surface:#fafbf7;
+  --surface-2:#e9eee5;
+  --surface-3:#dce5d8;
+  --glass:rgba(250,251,247,.76);
+  --glass-strong:rgba(250,251,247,.94);
+  --ink:#1c2922;
+  --ink-2:#35483a;
+  --muted:#68756b;
+  --faint:#929d91;
+  --line:#dce2d8;
+  --line-2:#cbd5c8;
+  --accent:#9ab85c;
+  --accent-ink:#597634;
+  --accent-soft:rgba(154,184,92,.14);
+  --wire:#6f8c50;
+  --wire-soft:rgba(111,140,80,.12);
+  --sunset:linear-gradient(110deg,#c9f06a 0%,#9dbb60 55%,#6e8c51 100%);
+  --ink-grad:linear-gradient(180deg,#1c2922 25%,#53694c 100%);
+  --code-bg:#1c2922;
+  --code-line:#35483a;
+  --shadow-sm:0 1px 2px rgba(28,41,34,.04),0 4px 14px rgba(28,41,34,.04);
+  --shadow-md:0 2px 6px rgba(28,41,34,.04),0 22px 44px -18px rgba(28,41,34,.14);
+  --shadow-lg:0 40px 90px -40px rgba(28,41,34,.28);
+}
+body { background:var(--bg); color:var(--ink); }
+.nav { background:rgba(243,244,238,.82); border-bottom-color:rgba(205,213,200,.5); }
+.nav.is-scrolled { background:rgba(250,251,247,.94); border-color:var(--line); box-shadow:0 10px 30px -20px rgba(28,41,34,.2); }
+.nav__links { background:rgba(250,251,247,.72); border-color:var(--line); }
+.nav__pill { background:#fff; box-shadow:0 1px 2px rgba(28,41,34,.06),0 6px 16px -6px rgba(28,41,34,.14); }
+.brand__mark { color:var(--wire); }
+.menu { background:radial-gradient(80vw 50vh at 100% 0%,rgba(201,240,106,.35),transparent 70%),radial-gradient(80vw 50vh at 0% 100%,rgba(211,224,202,.8),transparent 70%),var(--bg); }
+.spine { display:none; }
+.footer { background:#e9eee5; border-color:#d6ded2; }
+.footer__word span { background-image:linear-gradient(90deg,#1c2922 0%,#6f8c50 55%,#9ab85c 100%); }
