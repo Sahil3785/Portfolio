@@ -1,88 +1,113 @@
-import Hero from '../components/Hero';
-import Calculator from '../components/Calculator';
-import { ArrowRight, Bolt } from '../components/Icons';
-import NextPage from '../components/NextPage';
-import Services from '../components/Services';
-import Spotlight from '../components/Spotlight';
-import Stream from '../components/Stream';
-import { MaskLines } from '../components/UI';
-import { Project } from '../components/Work';
-import { experience, profile, projects } from '../data/content';
+import { ArrowRight, ArrowUpRight } from '../components/Icons';
 import { Link } from '../lib/router';
+import { profile, projects, services, experience } from '../data/content';
 
-function FeaturedWork() {
+const featured = [
+  projects.find((p) => p.title === 'Asha Deep School Portal'),
+  projects.find((p) => p.title === 'Company CRM'),
+  projects.find((p) => p.title === 'Quotation Generator'),
+].filter(Boolean);
+
+function Blueprint() {
   return (
-    <section className="featured" aria-labelledby="featured-title">
+    <div className="new-hero__blueprint" aria-label="Example business workflow from website to CRM to automated follow-up">
+      <div className="blueprint__top"><span className="blueprint__dots"><i /><i /><i /></span><span>BUSINESS SYSTEM / 001</span><span className="blueprint__live">CONNECTED</span></div>
+      <div className="blueprint__canvas">
+        <div className="blueprint__line blueprint__line--one" />
+        <div className="blueprint__line blueprint__line--two" />
+        <div className="blueprint__node blueprint__node--web"><span className="blueprint__icon">↗</span><b>Website</b><small>New enquiry</small></div>
+        <div className="blueprint__node blueprint__node--crm"><span className="blueprint__icon">▦</span><b>CRM</b><small>Lead created</small></div>
+        <div className="blueprint__node blueprint__node--auto"><span className="blueprint__icon">✳</span><b>Automation</b><small>Follow-up sent</small></div>
+        <span className="blueprint__pulse blueprint__pulse--a" /><span className="blueprint__pulse blueprint__pulse--b" />
+      </div>
+      <div className="blueprint__bottom"><span><i /> EXAMPLE WORKFLOW</span><span>LESS MANUAL WORK <b>↗</b></span></div>
+      <div className="blueprint__note"><span>01</span><p>One connected flow.<br /><b>Fewer things to chase.</b></p></div>
+    </div>
+  );
+}
+
+function NewHero() {
+  return (
+    <section className="new-hero">
       <div className="container">
-        <div className="section-head section-head--row">
-          <MaskLines id="featured-title" className="section-title" lines={['Selected work']} />
-          <Link to="/work" className="text-link" data-reveal style={{ '--d': '0.15s' }}>
-            See all projects <ArrowRight />
-          </Link>
+        <div className="new-hero__eyebrow"><span /> INDEPENDENT DEVELOPER & AUTOMATION BUILDER <span className="new-hero__location">BASED IN INDIA · WORKING WORLDWIDE</span></div>
+        <div className="new-hero__grid">
+          <div className="new-hero__copy">
+            <p className="new-hero__kicker">YOUR BUSINESS, WITH LESS BUSYWORK.</p>
+            <h1>Build a business<br /><em>that runs</em> smoother.</h1>
+            <p className="new-hero__lede">I design and build the websites, portals, CRMs and automations that help small teams spend less time managing tools—and more time moving forward.</p>
+            <div className="new-hero__actions"><Link to="/contact" className="new-button">Discuss your project <ArrowUpRight /></Link><Link to="/work" className="new-text-link">Explore selected work <ArrowRight /></Link></div>
+            <div className="new-hero__trust"><span className="new-hero__avatar">S</span><span><b>Hey, I'm Sahil.</b><small>Web · No-code · Automation</small></span><span className="new-hero__trust-divider" /><span className="new-hero__availability"><i /> Available for select projects</span></div>
+          </div>
+          <Blueprint />
         </div>
-        <div className="featured__grid">
-          {projects
-            .filter((p) => ['Company CRM', 'Quotation Generator'].includes(p.title))
-            .sort((a, b) => ['Company CRM', 'Quotation Generator'].indexOf(a.title) - ['Company CRM', 'Quotation Generator'].indexOf(b.title))
-            .map((p, i) => (
-              <div key={p.title} data-reveal style={{ '--d': `${i * 0.1}s` }}>
-                <Project project={p} headingLevel="h3" />
-              </div>
-            ))}
-        </div>
+        <div className="new-hero__bottom"><span>SCROLL TO EXPLORE</span><span>01 — 05</span></div>
       </div>
     </section>
   );
 }
 
-function AboutTeaser() {
+function CapabilitySection() {
+  return (
+    <section className="new-capabilities">
+      <div className="container">
+        <div className="new-section-intro"><div><span className="new-label">WHAT I CAN BUILD</span><h2>Good work starts<br />with the <em>right system.</em></h2></div><p>Not another collection of disconnected tools. A practical setup shaped around how your business actually works.</p></div>
+        <div className="new-service-list">
+          {services.map((service, i) => (
+            <Link to="/services" key={service.id} className="new-service-row">
+              <span className="new-service-number">0{i + 1}</span><span className="new-service-main"><b>{service.title}</b><small>{service.short}</small></span><span className="new-service-tools">{service.tools.slice(0, 3).join(' / ')}</span><span className="new-service-arrow"><ArrowUpRight /></span>
+            </Link>
+          ))}
+        </div>
+        <div className="new-capabilities__foot"><span>ONE PROJECT OR A CONNECTED ECOSYSTEM</span><Link to="/services">See all services <ArrowRight /></Link></div>
+      </div>
+    </section>
+  );
+}
+
+function SelectedWork() {
+  return (
+    <section className="new-work">
+      <div className="container">
+        <div className="new-section-intro new-section-intro--work"><div><span className="new-label">SELECTED WORK / 2025—26</span><h2>Built to solve<br /><em>real problems.</em></h2></div><p>From business operations to multi-platform applications—each build starts with a real use case.</p></div>
+        <div className="new-project-grid">
+          {featured.map((project, i) => (
+            <article className={`new-project new-project--${i + 1}`} key={project.title}>
+              <a className="new-project__visual" href={project.live || project.link} target="_blank" rel="noreferrer" aria-label={`Open ${project.title}`}>
+                {project.media ? <img src={project.media} alt={`${project.title} project preview`} loading="lazy" /> : <div className="new-project__placeholder"><span>CRM</span><span>LEADS</span><span>TEAM</span></div>}
+                <span className="new-project__open"><ArrowUpRight /></span>
+              </a>
+              <div className="new-project__meta"><span>0{i + 1} / CASE STUDY</span><span>{project.badge || 'PRODUCT BUILD'}</span></div>
+              <h3>{project.title}</h3><p>{project.desc}</p>
+              <div className="new-project__tags">{project.tech.slice(0, 4).map((t) => <span key={t}>{t}</span>)}</div>
+            </article>
+          ))}
+        </div>
+        <div className="new-work__more"><Link to="/work" className="new-button new-button--outline">View all projects <ArrowUpRight /></Link></div>
+      </div>
+    </section>
+  );
+}
+
+function Approach() {
+  const steps = [
+    ['01', 'Understand the problem', 'We start with what is slowing your team down, not a tool or template.'],
+    ['02', 'Map the right solution', 'I outline the screens, data and integrations before building.'],
+    ['03', 'Build, test, refine', 'You see progress in stages and can give feedback as we go.'],
+    ['04', 'Launch with confidence', 'Your system goes live with a clear handover and next steps.'],
+  ];
+  return (
+    <section className="new-approach"><div className="container"><div className="new-approach__head"><span className="new-label">A CLEAR WAY OF WORKING</span><h2>Simple process.<br /><em>Thoughtful execution.</em></h2><p>Whether it is a website or a connected operations system, you know what is happening at every step.</p></div><div className="new-steps">{steps.map(([n, title, desc]) => <div className="new-step" key={n}><span>{n}</span><h3>{title}</h3><p>{desc}</p></div>)}</div></div></section>
+  );
+}
+
+function AboutAndContact() {
   const current = experience.find((e) => e.kind === 'work' && e.current);
   return (
-    <section className="teaser" aria-labelledby="teaser-title">
-      <div className="container teaser__grid">
-        <div className="teaser__photo" data-reveal="scale">
-          <div className="teaser__frame">
-            <picture>
-              <source srcSet={profile.photo} type="image/webp" />
-              <img src={profile.photoFallback} alt={`Portrait of ${profile.name}`} width="720" height="900" loading="lazy" decoding="async" />
-            </picture>
-          </div>
-          {current && (
-            <span className="float-chip float-chip--a">
-              <Bolt /> {current.org}
-            </span>
-          )}
-        </div>
-        <div className="teaser__copy">
-          <MaskLines id="teaser-title" className="section-title" lines={["Hi, I'm Sahil."]} />
-          <p className="lede" data-reveal style={{ '--d': '0.15s' }}>
-            {current ? `${current.title} at ${current.org}` : profile.role}. I build client portals, internal tools and workflow automations, combining no-code speed with custom development when a project needs more flexibility.
-          </p>
-          <div className="teaser__actions" data-reveal style={{ '--d': '0.25s' }}>
-            <Link to="/about" className="btn btn--ghost">
-              More about me
-            </Link>
-            <Link to="/experience" className="text-link">
-              See my experience <ArrowRight />
-            </Link>
-          </div>
-        </div>
-      </div>
-    </section>
+    <section className="new-about"><div className="container new-about__grid"><div className="new-about__mark">S<span>.</span></div><div><span className="new-label">A LITTLE ABOUT ME</span><h2>Builder mindset.<br /><em>Business first.</em></h2><p>I'm Sahil, a developer working across no-code platforms, frontend engineering and workflow automation. At {current?.org || 'VR Automations'}, I turn business requirements into portals, internal tools and connected workflows. I care about making the result useful, maintainable and easy for a team to run.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make work<br />flow better.</h3><Link to="/contact" className="new-button">Tell me what you need <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>
   );
 }
 
-export default function Home({ ready }) {
-  return (
-    <>
-      <Hero ready={ready} />
-      <Stream />
-      <Services />
-      <Spotlight />
-      <Calculator />
-      <FeaturedWork />
-      <AboutTeaser />
-      <NextPage current="/" />
-    </>
-  );
+export default function Home() {
+  return <div className="new-home"><NewHero /><CapabilitySection /><SelectedWork /><Approach /><AboutAndContact /></div>;
 }
