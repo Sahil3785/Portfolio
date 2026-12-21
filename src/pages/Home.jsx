@@ -102,6 +102,14 @@ function SelectedWork() {
               </a>
               <div className="new-project__meta"><span>0{i + 1} / CASE STUDY</span><span>{project.badge || 'PRODUCT BUILD'}</span></div>
               <h3>{project.title}</h3><p>{project.desc}</p>
+              {project.caseStudy && (
+                <details className="new-project__case-study">
+                  <summary>Read the project breakdown <span aria-hidden="true">+</span></summary>
+                  <p><b>Context:</b> {project.caseStudy.context}</p>
+                  <p><b>Build:</b> {project.caseStudy.build}</p>
+                  <p><b>Delivered:</b> {project.caseStudy.delivered}</p>
+                </details>
+              )}
               <div className="new-project__tags">{project.tech.slice(0, 4).map((t) => <span key={t}>{t}</span>)}</div>
             </article>
           ))}
