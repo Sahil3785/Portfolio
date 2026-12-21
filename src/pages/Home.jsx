@@ -48,6 +48,28 @@ function NewHero() {
   );
 }
 
+function BusinessOutcomes() {
+  const items = [
+    ['01', 'Capture better enquiries', 'Clear websites and forms that give potential customers an obvious next step.'],
+    ['02', 'Keep work connected', 'Portals, CRMs and databases that give your team one dependable place to work.'],
+    ['03', 'Reduce repeat admin', 'Automations that move information and follow-ups between the tools you already use.'],
+  ];
+  return (
+    <section className="new-outcomes" aria-label="Business outcomes">
+      <div className="container">
+        <div className="new-outcomes__head"><span className="new-label">BUILT AROUND YOUR BUSINESS</span><p>Useful systems should make everyday work clearer—not add another tool to manage.</p></div>
+        <div className="new-outcomes__grid">
+          {items.map(([number, title, text]) => (
+            <article className="new-outcome" key={number}>
+              <span>{number}</span><h3>{title}</h3><p>{text}</p>
+            </article>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
+
 function CapabilitySection() {
   return (
     <section className="new-capabilities">
@@ -110,5 +132,5 @@ function AboutAndContact() {
 }
 
 export default function Home() {
-  return <div className="new-home"><NewHero /><CapabilitySection /><SelectedWork /><Approach /><AboutAndContact /></div>;
+  return <div className="new-home"><NewHero /><BusinessOutcomes /><CapabilitySection /><SelectedWork /><Approach /><AboutAndContact /></div>;
 }
