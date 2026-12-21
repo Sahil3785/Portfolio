@@ -55,6 +55,16 @@ export function Project({ project, headingLevel = 'h2' }) {
           </ul>
           <Heading className="project__title">{project.title}</Heading>
           <p className="project__desc">{project.desc}</p>
+          {project.caseStudy && (
+            <details className="project__case-study">
+              <summary>Explore the build <span aria-hidden="true">+</span></summary>
+              <dl>
+                <div><dt>Business context</dt><dd>{project.caseStudy.context}</dd></div>
+                <div><dt>What I built</dt><dd>{project.caseStudy.build}</dd></div>
+                <div><dt>Delivered</dt><dd>{project.caseStudy.delivered}</dd></div>
+              </dl>
+            </details>
+          )}
         </div>
         {(project.live || project.link) && (
           <div className="project__links">
