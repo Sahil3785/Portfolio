@@ -12,17 +12,23 @@ const featured = [
 
 function Blueprint() {
   return (
-    <div className="new-hero__blueprint" aria-label="Example business workflow from website to CRM to automated follow-up">
-      <div className="blueprint__top"><span className="blueprint__dots"><i /><i /><i /></span><span>BUSINESS SYSTEM / 001</span><span className="blueprint__live">CONNECTED</span></div>
-      <div className="blueprint__canvas">
-        <div className="blueprint__line blueprint__line--one" /><div className="blueprint__line blueprint__line--two" />
-        <div className="blueprint__node blueprint__node--web"><span className="blueprint__icon">↗</span><b>Website</b><small>New enquiry</small></div>
-        <div className="blueprint__node blueprint__node--crm"><span className="blueprint__icon">▦</span><b>CRM</b><small>Lead created</small></div>
-        <div className="blueprint__node blueprint__node--auto"><span className="blueprint__icon">✳</span><b>Automation</b><small>Follow-up sent</small></div>
-        <span className="blueprint__pulse blueprint__pulse--a" /><span className="blueprint__pulse blueprint__pulse--b" />
+    <div className="product-scene" aria-label="Illustrated business workspace showing a CRM dashboard, client portal and connected automation">
+      <div className="product-scene__glow" />
+      <div className="scene-window">
+        <div className="scene-window__bar"><span className="scene-dots"><i /><i /><i /></span><span>workspace / overview</span><span className="scene-window__secure">● LIVE WORKSPACE</span></div>
+        <div className="scene-dashboard">
+          <aside className="scene-sidebar"><b className="scene-brand"><i /> flowdesk</b><span className="is-active">◫ Overview</span><span>▤ Contacts</span><span>◷ Activity</span><span>⚙ Settings</span><div className="scene-profile"><i>SK</i><span><b>Workspace</b><small>Business account</small></span></div></aside>
+          <div className="scene-main">
+            <div className="scene-heading"><div><small>MONDAY, DECEMBER 21</small><b>Good morning, team <em>✳</em></b></div><span>＋ New lead</span></div>
+            <div className="scene-metrics"><div><small>Total leads</small><b>1,284 <i>↗ 12.8%</i></b><span className="scene-spark scene-spark--one" /></div><div><small>In progress</small><b>248 <i>↗ 8.2%</i></b><span className="scene-spark scene-spark--two" /></div><div><small>Won this month</small><b>₹4.8L <i>↗ 18%</i></b><span className="scene-spark scene-spark--three" /></div></div>
+            <div className="scene-lower"><div className="scene-table"><header><b>Recent enquiries</b><small>View all ↗</small></header><div className="scene-table__row"><i className="scene-avatar scene-avatar--a">AR</i><span><b>Arjun Rao</b><small>Website enquiry</small></span><em>New</em></div><div className="scene-table__row"><i className="scene-avatar scene-avatar--b">MS</i><span><b>Meera Shah</b><small>Referral</small></span><em className="is-warm">In review</em></div><div className="scene-table__row"><i className="scene-avatar scene-avatar--c">VK</i><span><b>Vikram Kumar</b><small>Contact form</small></span><em className="is-done">Qualified</em></div></div><div className="scene-activity"><b>Pipeline health</b><div className="scene-donut"><span>78<small>%</small></span></div><small>Tasks on track</small><div className="scene-progress"><i /></div></div></div>
+          </div>
+        </div>
       </div>
-      <div className="blueprint__bottom"><span><i /> EXAMPLE WORKFLOW</span><span>LESS MANUAL WORK <b>↗</b></span></div>
-      <div className="blueprint__note"><span>01</span><p>One connected flow.<br /><b>Fewer things to chase.</b></p></div>
+      <div className="scene-float scene-float--automation"><span className="scene-float__icon">✳</span><div><small>AUTOMATION RUN</small><b>New lead follow-up</b><em><i /> Completed just now</em></div><span className="scene-check">✓</span></div>
+      <div className="scene-float scene-float--portal"><span className="scene-portal-icon">▣</span><div><small>CLIENT PORTAL</small><b>Project workspace</b><span className="scene-portal-lines"><i /><i /><i /></span></div><span className="scene-portal-arrow">↗</span></div>
+      <div className="scene-stamp"><span>DESIGNED</span><b>TO WORK</b><i>✳</i></div>
+      <div className="scene-caption"><i /> CONNECTED BUSINESS SYSTEMS <span>01 / 03</span></div>
     </div>
   );
 }
