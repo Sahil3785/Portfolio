@@ -83,6 +83,11 @@ function ServiceDetail({ service, index }) {
             {service.text}
           </p>
 
+          <div className="svc__fit" data-reveal style={{ '--d': '0.18s' }}>
+            <div><span>BEST FOR</span><p>{service.bestFor}</p></div>
+            <div><span>WHAT CHANGES</span><p>{service.outcome}</p></div>
+          </div>
+
           <div className="svc__box" data-reveal style={{ '--d': '0.2s' }}>
             <p className="card__label">What you get</p>
             <ul className="svc__list">
