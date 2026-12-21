@@ -37,7 +37,6 @@ function FeaturedWork() {
 
 function AboutTeaser() {
   const current = experience.find((e) => e.kind === 'work' && e.current);
-  const school = experience.find((e) => e.kind === 'education');
   return (
     <section className="teaser" aria-labelledby="teaser-title">
       <div className="container teaser__grid">
@@ -62,9 +61,7 @@ function AboutTeaser() {
         <div className="teaser__copy">
           <MaskLines id="teaser-title" className="section-title" lines={["Hi, I'm Sahil."]} />
           <p className="lede" data-reveal style={{ '--d': '0.15s' }}>
-            {current ? `${current.title} at ${current.org}` : profile.role}
-            {school ? `, and a ${school.title} student at ${school.org}. ` : '. '}
-            I build the automation that runs behind the scenes, and the frontends people actually see.
+            {current ? `${current.title} at ${current.org}` : profile.role}. I build client portals, internal tools and workflow automations, combining no-code speed with custom development when a project needs more flexibility.
           </p>
           <div className="teaser__actions" data-reveal style={{ '--d': '0.25s' }}>
             <Link to="/about" className="btn btn--ghost">
