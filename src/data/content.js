@@ -270,7 +270,7 @@ export const pages = [
     label: 'Services',
     nav: true,
     title: 'Services | Sahil',
-    description: 'Business websites, custom dashboards, client portals, CRM systems and workflow automation built around how your team works.',
+    description: 'Explore business websites, custom dashboards, client portals, CRM systems and workflow automation—see who each service helps, what is included and how to start.',
     lines: ['Business systems', 'built around you.'],
     lede: 'From a polished website to the systems behind daily operations, build only what your business needs — and connect it all when you are ready.',
   },
@@ -279,7 +279,7 @@ export const pages = [
     label: 'Work',
     nav: true,
     title: 'Work | Sahil',
-    description: 'Selected work across business CRMs, quotation workflows, client portals, custom apps and automation systems.',
+    description: 'Project breakdowns across business CRMs, quotation workflows, client portals, custom apps and automation systems, including the context and what was delivered.',
     lines: ['Selected work'],
     lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.',
   },
@@ -313,7 +313,7 @@ export const pages = [
     path: '/contact',
     label: 'Contact',
     title: 'Start a project | Sahil',
-    description: 'Tell Sahil what your business needs. Share a project brief for a website, portal, CRM or automation and get a clear next step.',
+    description: 'Tell Sahil what your business needs. Share your project type, budget range and goals for a website, portal, CRM or automation.',
   },
 ];
 
