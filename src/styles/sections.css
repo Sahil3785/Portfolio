@@ -2315,7 +2315,7 @@
 .new-text-link { display:inline-flex; align-items:center; gap:10px; color:#26372b; font-size:.9rem; font-weight:600; }
 .new-text-link:hover { color:#79963f; }
 .new-hero__trust { display:flex; align-items:center; gap:12px; margin-top:60px; color:#526057; }
-.new-hero__avatar { width:38px; height:38px; display:grid; place-items:center; border-radius:50%; background:#dce8c4; color:#526b2c; font:700 1.2rem var(--f-display); }
+.new-hero__avatar { width:38px; height:38px; display:grid; place-items:center; border-radius:50%; object-fit:cover; object-position:center; background:#dce8c4; color:#526b2c; font:700 1.2rem var(--f-display); }
 .new-hero__trust>span:nth-child(2) { display:grid; line-height:1.35; }
 .new-hero__trust b { font-size:.82rem; color:#24332a; }
 .new-hero__trust small { color:#778078; font-size:.73rem; }
