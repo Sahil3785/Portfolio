@@ -72,13 +72,32 @@ function BusinessOutcomes() {
   );
 }
 
+function ServiceArtwork({ kind }) {
+  return (
+    <div className={`service-art service-art--${kind}`} aria-hidden="true">
+      <div className="service-art__backdrop" />
+      <div className="service-art__panel">
+        <div className="service-art__top"><i /><i /><i /><span>{kind === 'workflow' ? 'AUTOMATION FLOW' : kind === 'storefront' ? 'WEBSITE PREVIEW' : kind === 'sync' ? 'DATA CONNECTION' : kind === 'nocode' ? 'CLIENT PORTAL' : 'APP DASHBOARD'}</span></div>
+        <div className="service-art__body">
+          <div className="service-art__rail"><i /><i /><i /><i /></div>
+          <div className="service-art__content"><b /><b /><div className="service-art__blocks"><i /><i /><i /></div><div className="service-art__line" /><div className="service-art__line service-art__line--short" /></div>
+        </div>
+      </div>
+      <span className="service-art__badge">{kind === 'workflow' ? '↗ CONNECTED' : kind === 'storefront' ? '✳ RESPONSIVE' : kind === 'sync' ? '↔ IN SYNC' : kind === 'nocode' ? '▣ ROLE BASED' : '◫ CUSTOM UI'}</span>
+    </div>
+  );
+}
+
 function CapabilitySection() {
   return (
     <section className="new-capabilities">
       <div className="container">
         <div className="new-section-intro"><div><span className="new-label">WHAT I CAN BUILD</span><h2>Good work starts<br />with the <em>right system.</em></h2></div><p>Not another collection of disconnected tools. A practical setup shaped around how your business actually works.</p></div>
-        <div className="new-service-list">
-          {services.map((service, i) => <Link to="/services" key={service.id} className="new-service-row"><span className="new-service-number">0{i + 1}</span><span className="new-service-main"><b>{service.title}</b><small>{service.short}</small></span><span className="new-service-tools">{service.tools.slice(0, 3).join(' / ')}</span><span className="new-service-arrow"><ArrowUpRight /></span></Link>)}
+        <div className="service-card-grid">
+          {services.map((service, i) => <Link to="/services" key={service.id} className="service-card">
+            <ServiceArtwork kind={service.preview} />
+            <div className="service-card__body"><span className="service-card__number">0{i + 1} / SERVICE</span><span className="service-card__arrow"><ArrowUpRight /></span><h3>{service.title}</h3><p>{service.short}</p><div className="service-card__tools">{service.tools.slice(0, 3).map((tool) => <span key={tool}>{tool}</span>)}</div></div>
+          </Link>)}
         </div>
         <div className="new-capabilities__foot"><span>ONE PROJECT OR A CONNECTED ECOSYSTEM</span><Link to="/services">See all services <ArrowRight /></Link></div>
       </div>
