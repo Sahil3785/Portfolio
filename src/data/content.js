@@ -275,9 +275,9 @@ export const pages = [
     label: 'Work',
     nav: true,
     title: 'Work | Sahil',
-    description: 'Selected work across business CRMs, quotation workflows, client portals, custom apps and automation systems.'
+    description: 'Selected work across business CRMs, quotation workflows, client portals, custom apps and automation systems.',
     lines: ['Selected work'],
-    lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.'
+    lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.',
   },
   {
     path: '/about',
@@ -286,7 +286,7 @@ export const pages = [
     title: 'About | Sahil',
     description: 'Who Sahil is, how he works, and what he focuses on.',
     lines: ['The person behind', 'the workflows.'],
-    lede: 'I combine practical business thinking with frontend development, no-code platforms and automation to make everyday work simpler.'
+    lede: 'I combine practical business thinking with frontend development, no-code platforms and automation to make everyday work simpler.',
   },
   {
     path: '/experience',
@@ -295,7 +295,7 @@ export const pages = [
     title: 'Experience | Sahil',
     description: 'Roles, responsibilities and education.',
     lines: ['Where I have', 'built things.'],
-    lede: 'Experience building client portals, business apps, websites and connected workflows, alongside a degree in computer applications.'
+    lede: 'Experience building client portals, business apps, websites and connected workflows, alongside a degree in computer applications.',
   },
   {
     path: '/skills',
@@ -309,7 +309,7 @@ export const pages = [
     path: '/contact',
     label: 'Contact',
     title: 'Start a project | Sahil',
-    description: 'Tell Sahil what your business needs. Share a project brief for a website, portal, CRM or automation and get a clear next step.'
+    description: 'Tell Sahil what your business needs. Share a project brief for a website, portal, CRM or automation and get a clear next step.',
   },
 ];
 
@@ -322,7 +322,7 @@ export const services = [
     cta: 'Plan a frontend build',
     glyph: 'layout',
     title: 'Web apps & dashboards',
-    short: 'Custom tools that make day-to-day operations easier.'
+    short: 'Custom tools that make day-to-day operations easier.',
     text: 'Dashboards, internal tools and web apps with a clean component system, responsive layouts and smooth interactions, wired to your APIs. When your team needs it on a phone or a PC, the same code ships as an Android or Windows app.',
     deliverables: [
       'Responsive React or Next.js app',
@@ -338,7 +338,7 @@ export const services = [
     cta: 'Plan an automation',
     glyph: 'flow',
     title: 'Workflow automation',
-    short: 'Move repetitive tasks out of inboxes and spreadsheets.'
+    short: 'Move repetitive tasks out of inboxes and spreadsheets.',
     text: 'n8n, make.com and trigger.dev workflows for lead handling, content publishing, WhatsApp chatbots and AI-assisted tasks, with retries and alerts built in.',
     deliverables: [
       'Mapped workflow with clear triggers',
@@ -370,7 +370,7 @@ export const services = [
     cta: 'Plan a database integration',
     glyph: 'db',
     title: 'Data & system integration',
-    short: 'Keep business information connected across your tools.'
+    short: 'Keep business information connected across your tools.',
     text: 'Supabase, Airtable and MongoDB set up properly and connected to your apps through REST APIs, webhooks and OAuth, with validation that keeps every record consistent.',
     deliverables: [
       'Schema and data model',
@@ -386,7 +386,7 @@ export const services = [
     cta: 'Plan a website',
     glyph: 'globe',
     title: 'Business websites',
-    short: 'Fast, clear websites built to turn visits into enquiries.'
+    short: 'Fast, clear websites built to turn visits into enquiries.',
     text: 'Landing pages, business websites and Shopify stores that load fast, look sharp on every screen and are easy for you to update. Built in Framer or Squarespace when you want to edit it yourself, or in code when you need more.',
     deliverables: [
       'Designed, responsive website',
