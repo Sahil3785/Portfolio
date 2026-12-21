@@ -1,13 +1,13 @@
 import Hero from '../components/Hero';
 import Calculator from '../components/Calculator';
-import { ArrowRight, Bolt, Cap } from '../components/Icons';
+import { ArrowRight, Bolt } from '../components/Icons';
 import NextPage from '../components/NextPage';
 import Services from '../components/Services';
 import Spotlight from '../components/Spotlight';
 import Stream from '../components/Stream';
 import { MaskLines } from '../components/UI';
 import { Project } from '../components/Work';
-import { experience, profile, projects, spotlight } from '../data/content';
+import { experience, profile, projects } from '../data/content';
 import { Link } from '../lib/router';
 
 function FeaturedWork() {
@@ -50,11 +50,6 @@ function AboutTeaser() {
           {current && (
             <span className="float-chip float-chip--a">
               <Bolt /> {current.org}
-            </span>
-          )}
-          {school && (
-            <span className="float-chip float-chip--b">
-              <Cap /> {school.org}
             </span>
           )}
         </div>
