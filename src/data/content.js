@@ -85,7 +85,7 @@ export const projects = [
     link: 'https://github.com/Sahil3785/crm-web-application',
     services: ['frontend', 'database'],
     preview: 'portal',
-    media: '',
+    media: '/media/projects/company-crm.svg',
   },
   {
     title: 'Quotation Generator',
