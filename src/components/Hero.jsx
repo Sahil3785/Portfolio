@@ -109,13 +109,13 @@ export default function Hero({ ready }) {
             </div>
             <div className="hero__float-card hero__float-card--top">
               <span className="hero__float-icon">↗</span>
-              <span><b>Lead captured</b><small>Automatically added to CRM</small></span>
-              <i>JUST NOW</i>
+              <span><b>Lead intake example</b><small>Saved to a connected CRM</small></span>
+              <i>EXAMPLE</i>
             </div>
             <div className="hero__float-card hero__float-card--bottom">
               <span className="hero__float-icon hero__float-icon--violet">✦</span>
-              <span><b>Workflow connected</b><small>Website · CRM · WhatsApp</small></span>
-              <em>LIVE</em>
+              <span><b>Connected workflow</b><small>Website · CRM · Messaging</small></span>
+              <em>DEMO</em>
             </div>
           </div>
         </div>
