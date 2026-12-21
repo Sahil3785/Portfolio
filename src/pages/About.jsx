@@ -3,14 +3,5 @@ import PageHeader from '../components/PageHeader';
 import Process from '../components/Process';
 import Profile from '../components/Profile';
 import { pageFor } from '../data/content';
-
-export default function About() {
-  return (
-    <>
-      <PageHeader page={pageFor('/about')} />
-      <Profile />
-      <Process />
-      <NextPage current="/about" />
-    </>
-  );
-}
+const PRINCIPLES=[['01','Understand the work','Start with the people, hand-offs and information involved—not with a tool picked in advance.'],['02','Keep the system clear','Build interfaces and workflows that are understandable, maintainable and practical for the team using them.'],['03','Connect what matters','Use APIs, webhooks and reliable data structures to reduce duplicate entry and keep records consistent.']];
+export default function About(){return <div className="portfolio-page about-page"><PageHeader page={pageFor('/about')}/><Profile/><section className="principles-section" aria-labelledby="principles-title"><div className="container"><div className="portfolio-section-head"><div><span className="portfolio-eyebrow">HOW I WORK</span><h2 id="principles-title">A practical way<br/>to build <em>better.</em></h2></div><p>Good software should make the next step obvious—for the business owner, the team and the person maintaining it.</p></div><div className="principles-grid">{PRINCIPLES.map(([n,title,copy])=><article className="principle-card" key={n}><span>{n} / PRINCIPLE</span><h3>{title}</h3><p>{copy}</p></article>)}</div></div></section><Process/><NextPage current="/about"/></div>}
