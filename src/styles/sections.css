@@ -2528,3 +2528,29 @@
   .svc__fit { grid-template-columns: 1fr; }
   .project__case-study dl > div { grid-template-columns: 1fr; gap: 4px; }
 }
+
+.new-project__case-study {
+  margin-top: 16px;
+  padding-top: 12px;
+  border-top: 1px solid var(--new-line);
+}
+.new-project__case-study summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  color: var(--ink);
+  font-size: .84rem;
+  font-weight: 650;
+  list-style: none;
+}
+.new-project__case-study summary::-webkit-details-marker { display: none; }
+.new-project__case-study summary span { color: var(--new-muted); font-size: 1.2rem; }
+.new-project__case-study p {
+  margin-top: 10px;
+  color: var(--new-muted);
+  font-size: .82rem;
+  line-height: 1.5;
+}
+.new-project__case-study p b { color: var(--ink); }
