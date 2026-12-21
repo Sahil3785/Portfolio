@@ -23,11 +23,11 @@ export const profile = {
 export const WEB3FORMS_KEY = '96a0fee7-758c-4d3a-b4a3-e1bd68c35cd4';
 
 export const hero = {
-  lead: 'I build',
-  rotate: ['websites', 'automations', 'no-code platforms', 'web and mobile apps', 'database integrations'],
-  tail: 'that run your business.',
+  lead: 'Make your business',
+  rotate: ['work smarter.', 'run smoother.', 'grow with clarity.'],
+  tail: 'without the busywork.',
   intro:
-    "Hi, I'm Sahil. I build websites in Framer, Squarespace and code, no-code platforms in Softr and Airtable, automations, and apps that run on the web, Android and Windows, so your team spends less time on busywork and more on the work that matters.",
+    "I design and build the websites, CRMs, client portals and automations that bring your business tools together — so leads don't get lost, work doesn't get repeated, and your team can focus on moving forward.",
 };
 
 export const statement =
