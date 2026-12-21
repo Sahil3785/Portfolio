@@ -6,7 +6,7 @@ import { Magnetic, RollLabel } from './UI';
 export const whatsappLink = (text = '') =>
   profile.whatsapp ? `https://wa.me/${profile.whatsapp}${text ? `?text=${encodeURIComponent(text)}` : ''}` : '';
 
-export default function CtaBand({ title = 'Have something in mind?', text }) {
+export default function CtaBand({ title = 'Let’s build something useful.', text }) {
   return (
     <section className="band-wrap" aria-label="Start a project">
       <div className="container">
@@ -16,7 +16,7 @@ export default function CtaBand({ title = 'Have something in mind?', text }) {
           <div className="band__copy">
             <h2 className="band__title">{title}</h2>
             <p className="band__text">
-              {text || 'Build your project brief in about two minutes. I reply within 24 hours with a clear plan.'}
+              {text || 'Share a few details about your project. I’ll review the brief and get back to you with a practical next step.'}
             </p>
           </div>
           <div className="band__actions">
