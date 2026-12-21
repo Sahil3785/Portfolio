@@ -2,7 +2,7 @@
 
 export const profile = {
   name: 'Sahil',
-  role: 'No-code, Automation & Frontend Developer',
+  role: 'Web, No-code & Automation Developer',
   availability: 'Open to freelance projects',
   email: 'sahilsgt010@gmail.com',
   gmail: 'https://mail.google.com/mail/?view=cm&fs=1&to=sahilsgt010@gmail.com',
@@ -23,11 +23,11 @@ export const profile = {
 export const WEB3FORMS_KEY = '96a0fee7-758c-4d3a-b4a3-e1bd68c35cd4';
 
 export const hero = {
-  lead: 'Make your business',
-  rotate: ['work smarter.', 'run smoother.', 'grow with clarity.'],
-  tail: 'without the busywork.',
+  lead: 'I build systems that',
+  rotate: ['save your team time', 'connect your tools', 'keep work moving'],
+  tail: 'so you can grow.',
   intro:
-    "I design and build the websites, CRMs, client portals and automations that bring your business tools together — so leads don't get lost, work doesn't get repeated, and your team can focus on moving forward.",
+    "Websites, CRMs, client portals and automations — designed to work as one. I help businesses capture leads, cut repetitive admin and keep important information moving between the tools they already use.",
 };
 
 export const statement =
@@ -76,6 +76,7 @@ export const projects = [
   },
   {
     title: 'Company CRM',
+    badge: 'Business operations · Live demo',
     tech: ['Next.js', 'Supabase', 'TypeScript'],
     desc: 'A CRM with separate admin, HR and employee portals: lead pipeline, call logs, attendance, tasks, tickets and documents. Try it live with the one-click demo logins.',
     live: 'https://startup-squad-crm.vercel.app',
@@ -86,6 +87,7 @@ export const projects = [
   },
   {
     title: 'Quotation Generator',
+    badge: 'Sales workflow · Live demo',
     tech: ['Next.js', 'Airtable', 'jsPDF'],
     desc: 'Builds GST-ready quotations with auto-numbering, a client list stored in Airtable and one-click PDF export, built for a live trading business.',
     live: 'https://quotation-generator-phi.vercel.app',
@@ -186,7 +188,7 @@ export const experience = [
     kind: 'work',
     title: 'No-Code Developer',
     org: 'VR Automations',
-    date: 'May 2026 to present',
+    date: 'Jul 2026 to present',
     current: true,
     bullets: [
       'Build client portals, internal tools and business apps on no-code platforms such as Softr and Airtable.',
@@ -255,9 +257,9 @@ export const pages = [
   {
     path: '/',
     label: 'Home',
-    title: 'Sahil | Frontend, Automation and No-code Developer',
+    title: 'Sahil | Business Websites, Portals & Automation',
     description:
-      'Sahil builds frontends, websites, automations, no-code platforms and database integrations that save teams hours every week.',
+      'Build smarter business systems with Sahil: conversion-focused websites, custom portals, CRMs and workflow automation that connect your tools and reduce repetitive work.',
   },
   {
     path: '/services',
