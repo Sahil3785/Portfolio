@@ -33,9 +33,36 @@ const REVEAL_MS = 750;
 
 function setMeta(path) {
   const page = pageFor(path);
-  document.title = page ? page.title : 'Page not found | Sahil';
-  const desc = document.querySelector('meta[name="description"]');
-  if (desc) desc.setAttribute('content', page ? page.description : pages[0].description);
+  const title = page ? page.title : 'Page not found | Sahil';
+  const description = page ? page.description : pages[0].description;
+  const canonicalPath = path === '/' ? '/' : path.replace(/\\/$/, '');
+  const url = `https://buildwithsahil.me${canonicalPath}`;
+  document.title = title;
+
+  const setMetaTag = (selector, attribute, key, value) => {
+    let tag = document.head.querySelector(selector);
+    if (!tag) {
+      tag = document.createElement('meta');
+      tag.setAttribute(attribute, key);
+      document.head.appendChild(tag);
+    }
+    tag.setAttribute('content', value);
+  };
+
+  setMetaTag('meta[name="description"]', 'name', 'description', description);
+  setMetaTag('meta[property="og:title"]', 'property', 'og:title', title);
+  setMetaTag('meta[property="og:description"]', 'property', 'og:description', description);
+  setMetaTag('meta[property="og:url"]', 'property', 'og:url', url);
+  setMetaTag('meta[name="twitter:title"]', 'name', 'twitter:title', title);
+  setMetaTag('meta[name="twitter:description"]', 'name', 'twitter:description', description);
+
+  let canonical = document.head.querySelector('link[rel="canonical"]');
+  if (!canonical) {
+    canonical = document.createElement('link');
+    canonical.rel = 'canonical';
+    document.head.appendChild(canonical);
+  }
+  canonical.href = url;
 }
 
 export default function App() {
