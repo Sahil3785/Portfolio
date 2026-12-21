@@ -68,8 +68,8 @@ export default function Calculator() {
   const [people, setPeople] = useState(3);
   const [hours, setHours] = useState(6);
   const [pct, setPct] = useState(60);
-  const [currency, setCurrency] = useState('USD');
-  const [rate, setRate] = useState(CURRENCIES.USD.rate);
+  const [currency, setCurrency] = useState('INR');
+  const [rate, setRate] = useState(CURRENCIES.INR.rate);
 
   const cfg = CURRENCIES[currency];
   const manualMonth = people * hours * WEEKS_PER_MONTH;
@@ -102,7 +102,7 @@ export default function Calculator() {
         <div className="section-head">
           <MaskLines id="calc-title" className="section-title" lines={['What could', 'automation save?']} />
           <p className="lede" data-reveal style={{ '--d': '0.15s' }}>
-            Move the sliders to match one repetitive task in your business. The numbers update instantly.
+            Estimate the time and labour cost your team could reclaim by automating one repetitive workflow. Adjust the assumptions to match your operation.
           </p>
         </div>
 
@@ -190,7 +190,7 @@ export default function Calculator() {
             <button type="button" className="btn btn--primary calc__cta" onClick={plan}>
               Plan this automation
             </button>
-            <p className="calc__note">An estimate from your inputs. Real savings depend on the workflow.</p>
+            <p className="calc__note">Illustrative estimate only — actual savings depend on your process, tools and implementation.</p>
           </div>
         </div>
       </div>
