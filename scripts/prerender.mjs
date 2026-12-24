@@ -19,7 +19,7 @@ function escapeHtml(value = '') {
 }
 
 function setMeta(html, selector, replacement) {
-  const pattern = new RegExp(selector, 'i');
+  const pattern = selector instanceof RegExp ? selector : new RegExp(selector, 'i');
   return pattern.test(html) ? html.replace(pattern, replacement) : html.replace('</head>', `  ${replacement}\n  </head>`);
 }
 
