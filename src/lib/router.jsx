@@ -21,9 +21,9 @@ function readPath(hashMode) {
   return normalise(window.location.pathname);
 }
 
-export function RouterProvider({ children }) {
+export function RouterProvider({ children, initialPath }) {
   const hashMode = useHashMode();
-  const [path, setPath] = useState(() => readPath(hashMode));
+  const [path, setPath] = useState(() => initialPath || (typeof window !== 'undefined' ? readPath(hashMode) : '/'));
 
   useEffect(() => {
     const sync = () => setPath(readPath(hashMode));
