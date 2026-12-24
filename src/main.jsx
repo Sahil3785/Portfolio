@@ -1,5 +1,5 @@
 import { StrictMode } from 'react';
-import { createRoot } from 'react-dom/client';
+import { createRoot, hydrateRoot } from 'react-dom/client';
 import App from './App';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { RouterProvider } from './lib/router';
@@ -13,7 +13,8 @@ import './styles/portfolio-polish.css';
 // Reveal styles only hide content once we know JavaScript is running.
 document.documentElement.classList.replace('no-js', 'js');
 
-createRoot(document.getElementById('root')).render(
+const root = document.getElementById('root');
+const app = (
   <StrictMode>
     <ErrorBoundary>
       <RouterProvider>
@@ -22,3 +23,10 @@ createRoot(document.getElementById('root')).render(
     </ErrorBoundary>
   </StrictMode>
 );
+
+// Hydrate pre-rendered HTML in production; keep the normal Vite dev experience.
+if (root.hasChildNodes()) {
+  hydrateRoot(root, app);
+} else {
+  createRoot(root).render(app);
+}
