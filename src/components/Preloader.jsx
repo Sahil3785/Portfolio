@@ -14,15 +14,16 @@ function seenThisSession() {
 }
 
 export default function Preloader({ onDone }) {
-  const [skip] = useState(() => seenThisSession() || reducedMotion());
-  const [phase, setPhase] = useState(skip ? 'gone' : 'run');
+  // Keep the first render deterministic so server HTML hydrates without mismatch.
+  const [phase, setPhase] = useState('run');
   const [step, setStep] = useState(0);
   const fillRef = useRef(null);
   const countRef = useRef(null);
   const nodesRef = useRef(null);
 
   useEffect(() => {
-    if (skip) {
+    if (seenThisSession() || reducedMotion()) {
+      setPhase('gone');
       onDone();
       return;
     }
@@ -73,7 +74,7 @@ export default function Preloader({ onDone }) {
     };
     // onDone is stable from the parent
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [skip]);
+  }, []);
 
   if (phase === 'gone') return null;
 
@@ -82,18 +83,11 @@ export default function Preloader({ onDone }) {
       <div className="preloader__box">
         <div className="preloader__head">
           <span className="preloader__name">{profile.name}</span>
-          <span className="preloader__count" ref={countRef}>
-            000%
-          </span>
+          <span className="preloader__count" ref={countRef}>000%</span>
         </div>
         <div className="preloader__track">
           <div className="preloader__fill" ref={fillRef} />
-          <div className="preloader__nodes" ref={nodesRef}>
-            <i />
-            <i />
-            <i />
-            <i />
-          </div>
+          <div className="preloader__nodes" ref={nodesRef}><i /><i /><i /><i /></div>
         </div>
         <p className="preloader__step">&gt; {STEPS[step]}</p>
       </div>
