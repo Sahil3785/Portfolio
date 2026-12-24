@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const routes = ['/', '/services', '/work', '/about', '/experience', '/skills', '/contact', '/404'];
+const routes = ['/', '/services', '/work', '/about', '/experience', '/skills', '/contact', '/client-portal-development', '/custom-crm', '/business-automation', '/business-websites', '/blog', '/404'];
 const vite = await createServer({
   configFile: join(root, 'vite.config.js'),
   server: { middlewareMode: true },
@@ -25,11 +25,13 @@ function setMeta(html, selector, replacement) {
 
 try {
   const { render } = await vite.ssrLoadModule('/src/entry-server.jsx');
-  const { pages } = await vite.ssrLoadModule('/src/data/content.js');
+  const { pages, projects } = await vite.ssrLoadModule('/src/data/content.js');
+  const { seoPageFor, projectSlug } = await vite.ssrLoadModule('/src/data/seo-pages.js');
+  for (const project of projects) routes.splice(routes.length - 1, 0, `/work/${projectSlug(project)}`);
   const template = await readFile(join(dist, 'index.html'), 'utf8');
 
   for (const route of routes) {
-    const page = pages.find((item) => item.path === route);
+    const page = seoPageFor(route, pages) || pages.find((item) => item.path === route);
     const title = page?.title || 'Page not found | Sahil';
     const description = page?.description || 'The page you requested could not be found.';
     const canonical = `https://www.buildwithsahil.me${route === '/404' ? '/404' : route}`;

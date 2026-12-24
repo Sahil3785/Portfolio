@@ -18,6 +18,11 @@ import NotFound from './pages/NotFound';
 import ServicesPage from './pages/ServicesPage';
 import ToolkitPage from './pages/ToolkitPage';
 import WorkPage from './pages/WorkPage';
+import ServiceLandingPage from './pages/ServiceLandingPage';
+import ProjectDetailPage from './pages/ProjectDetailPage';
+import BlogPage from './pages/BlogPage';
+import { seoPageFor } from './data/seo-pages';
+import './styles/seo-pages.css';
 
 const ROUTES = {
   '/': Home,
@@ -27,13 +32,18 @@ const ROUTES = {
   '/experience': ExperiencePage,
   '/skills': ToolkitPage,
   '/contact': ContactPage,
+  '/blog': BlogPage,
+  '/client-portal-development': () => <ServiceLandingPage path="/client-portal-development" />,
+  '/custom-crm': () => <ServiceLandingPage path="/custom-crm" />,
+  '/business-automation': () => <ServiceLandingPage path="/business-automation" />,
+  '/business-websites': () => <ServiceLandingPage path="/business-websites" />,
 };
 
 const COVER_MS = 700;
 const REVEAL_MS = 750;
 
 function setMeta(path) {
-  const page = pageFor(path);
+  const page = seoPageFor(path, pages) || pageFor(path);
   const title = page ? page.title : 'Page not found | Sahil';
   const description = page ? page.description : pages[0].description;
   const canonicalPath = path === '/' ? '/' : (path.endsWith('/') && path !== '/' ? path.slice(0, -1) : path);
@@ -138,7 +148,8 @@ export default function App() {
     if (phase === 'reveal' && mainRef.current) mainRef.current.focus({ preventScroll: true });
   }, [phase]);
 
-  const Page = ROUTES[shown] || NotFound;
+  const isProjectPage = shown.startsWith('/work/');
+  const Page = ROUTES[shown] || (isProjectPage ? () => <ProjectDetailPage path={shown} /> : NotFound);
 
   return (
     <>
