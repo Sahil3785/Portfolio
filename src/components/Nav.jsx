@@ -6,6 +6,7 @@ import { GitHub, LinkedIn, Mail } from './Icons';
 import { Magnetic, RollLabel } from './UI';
 
 const LINKS = pages.filter((p) => p.nav);
+const useIsomorphicLayoutEffect = typeof window !== 'undefined' ? useLayoutEffect : useEffect;
 
 export function BrandMark() {
   return (
@@ -58,7 +59,7 @@ export default function Nav() {
     []
   );
 
-  useLayoutEffect(() => {
+  useIsomorphicLayoutEffect(() => {
     placePill(activeLink());
   }, [path, placePill, activeLink]);
 

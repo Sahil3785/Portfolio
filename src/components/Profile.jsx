@@ -24,9 +24,13 @@ const TOTAL = CODE.reduce((sum, line) => sum + line.reduce((s, [, t]) => s + t.l
 
 function CodeCard() {
   const ref = useRef(null);
-  const [count, setCount] = useState(() => (reducedMotion() ? TOTAL : 0));
+  const [count, setCount] = useState(0);
 
   useEffect(() => {
+    if (reducedMotion()) {
+      setCount(TOTAL);
+      return;
+    }
     if (count >= TOTAL) return;
     let timer;
     const stop = watchVisibility(
