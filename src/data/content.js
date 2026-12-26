@@ -296,6 +296,15 @@ export const pages = [
     lede: 'A transparent mix of real-world project work and clearly labelled demo builds, with the context, scope and tools behind each one.',
   },
   {
+    path: '/pricing',
+    label: 'Pricing',
+    nav: true,
+    title: 'Pricing | Sahil',
+    description: 'Starter, Growth and Pro packs for websites, automation and CRM or portal projects.',
+    lines: ['Simple pricing.'],
+    lede: 'Choose a starting pack. You get a fixed quote before work begins.',
+  },
+  {
     path: '/about',
     label: 'About',
     nav: true,
