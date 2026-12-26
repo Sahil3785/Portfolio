@@ -71,18 +71,15 @@ export function Project({ project, headingLevel = 'h2' }) {
         </div>
         <div className="project__links">
           <Link className="text-link" to={`/work/${projectSlug(project)}`}>Read case study <ArrowUpRight /></Link>
-          {(project.live || project.link) && (
-          <div className="project__links">
-            {project.live && (
-              <a className="text-link" href={project.live} target="_blank" rel="noreferrer">
-                Visit live site <ArrowUpRight />
-              </a>
-            )}
-            {project.link && (
-              <a className="text-link" href={project.link} target="_blank" rel="noreferrer">
-                <GitHub /> View the code
-              </a>
-            )}
+          {project.live && (
+            <a className="text-link" href={project.live} target="_blank" rel="noreferrer">
+              Visit live site <ArrowUpRight />
+            </a>
+          )}
+          {project.link && (
+            <a className="text-link" href={project.link} target="_blank" rel="noreferrer">
+              <GitHub /> View the code
+            </a>
           )}
         </div>
       </div>
