@@ -15,6 +15,7 @@ import ContactPage from './pages/ContactPage';
 import ExperiencePage from './pages/ExperiencePage';
 import Home from './pages/Home';
 import NotFound from './pages/NotFound';
+import PricingPage from './pages/PricingPage';
 import ServicesPage from './pages/ServicesPage';
 import ToolkitPage from './pages/ToolkitPage';
 import WorkPage from './pages/WorkPage';
@@ -27,6 +28,7 @@ import './styles/seo-pages.css';
 const ROUTES = {
   '/': Home,
   '/services': ServicesPage,
+  '/pricing': PricingPage,
   '/about': About,
   '/work': WorkPage,
   '/experience': ExperiencePage,

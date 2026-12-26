@@ -296,6 +296,15 @@ export const pages = [
     lede: 'A transparent mix of real-world project work and clearly labelled demo builds, with the context, scope and tools behind each one.',
   },
   {
+    path: '/pricing',
+    label: 'Pricing',
+    nav: true,
+    title: 'Pricing | Sahil',
+    description: 'Starter, Growth and Pro packs for websites, automation and CRM or portal projects.',
+    lines: ['Simple pricing.'],
+    lede: 'Choose a starting pack. You get a fixed quote before work begins.',
+  },
+  {
     path: '/about',
     label: 'About',
     nav: true,
@@ -467,7 +476,7 @@ export const faqs = [
 export const briefOptions = {
   tools: ['Google Sheets', 'Airtable', 'Softr', 'Supabase', 'Framer', 'Squarespace', 'Shopify', 'WhatsApp', 'Gmail', 'Notion', 'A CRM', 'Other'],
   size: ['A quick fix or small task', 'A complete project', 'Ongoing work', 'Not sure yet'],
-  budget: ['Under ₹15,000', '₹15,000–₹30,000', '₹30,000–₹60,000', '₹60,000+', 'Not sure yet'],
+  budget: ['Under ₹15,000', '₹15,000–₹30,000', '₹30,000–₹60,000', '₹60,000–₹90,000', '₹90,000+', 'Not sure yet'],
   timeline: ['As soon as possible', 'Within a month', 'Within 3 months', 'Flexible'],
 };
 
