@@ -55,6 +55,7 @@ export const stream = [
 export const projects = [
   {
     title: 'Asha Deep School Portal',
+    projectType: 'Real-world project',
     badge: 'Featured · Web + Android + Windows',
     tech: ['React', 'Supabase', 'Capacitor', 'Electron'],
     desc: 'A complete school system from one codebase: a public website for results, UPI fees and admissions, an Android app for teachers and a Windows app for the office, all on one Supabase database.',
@@ -67,6 +68,7 @@ export const projects = [
   },
   {
     title: 'Home Designer',
+    projectType: 'Demo build',
     badge: 'Desktop app · macOS + Windows',
     tech: ['React', 'TypeScript', 'Three.js', 'Tauri'],
     desc: 'An offline desktop studio for planning Indian homes: draw the plan in 2D, walk through it in 3D, check Vastu zones and estimate the cost of the whole build.',
@@ -78,7 +80,8 @@ export const projects = [
   },
   {
     title: 'Company CRM',
-    badge: 'Business operations · Live demo',
+    projectType: 'Real-world project',
+    badge: 'Business operations · Admin, HR & employee portals',
     tech: ['Next.js', 'Supabase', 'TypeScript'],
     desc: 'A CRM with separate admin, HR and employee portals: lead pipeline, call logs, attendance, tasks, tickets and documents. Try it live with the one-click demo logins.',
     caseStudy: { context: 'Business teams needed role-specific access to leads and day-to-day employee operations.', build: 'A CRM with separate admin, HR and employee experiences backed by Supabase.', delivered: 'Lead pipeline, call logs, attendance, tasks, tickets and document workflows, with a live demo.' },
@@ -90,7 +93,8 @@ export const projects = [
   },
   {
     title: 'Quotation Generator',
-    badge: 'Sales workflow · Live demo',
+    projectType: 'Real-world project',
+    badge: 'Sales workflow · GST quotation & PDF export',
     tech: ['Next.js', 'Airtable', 'jsPDF'],
     desc: 'Builds GST-ready quotations with auto-numbering, a client list stored in Airtable and one-click PDF export, built for a live trading business.',
     caseStudy: { context: 'A trading business needed a repeatable way to prepare and issue quotations.', build: 'A quotation workflow connected to Airtable for client records and jsPDF for document generation.', delivered: 'GST-ready quotations, automatic numbering, reusable client details and one-click PDF export.' },
@@ -102,6 +106,7 @@ export const projects = [
   },
   {
     title: 'LibraryOS',
+    projectType: 'Demo build',
     tech: ['Next.js', 'Supabase', 'PWA'],
     desc: 'An installable library management app with barcode book entry, device session control and automated due-date email reminders on a schedule.',
     caseStudy: { context: 'Library records and due-date follow-ups needed a structured, installable workflow.', build: 'A Next.js and Supabase application with PWA support and scheduled reminder automation.', delivered: 'Barcode book entry, device session control and automated due-date email reminders.' },
@@ -112,6 +117,7 @@ export const projects = [
   },
   {
     title: 'AI Lead System',
+    projectType: 'Demo build',
     tech: ['Node.js', 'Express', 'Supabase', 'Next.js'],
     desc: 'Lead intake run by modular agents (intake, qualification, dispatch) with retry logic, structured logging and an admin dashboard.',
     caseStudy: { context: 'Incoming leads needed a structured path from initial capture through qualification and routing.', build: 'A Node.js and Express workflow with modular intake, qualification and dispatch agents, backed by Supabase.', delivered: 'Lead processing stages, retry handling, structured logs and an admin dashboard.' },
@@ -122,6 +128,7 @@ export const projects = [
   },
   {
     title: 'Workflow Engine',
+    projectType: 'Demo build',
     tech: ['n8n', 'Airtable', 'APIs'],
     desc: 'A mission-critical automation layer for cross-platform data synchronization and CRM auditing.',
     caseStudy: { context: 'Operational records needed to stay aligned across connected business tools.', build: 'An n8n automation layer connected to Airtable and external APIs.', delivered: 'Cross-platform data synchronization and CRM audit workflows.' },
@@ -132,6 +139,7 @@ export const projects = [
   },
   {
     title: 'Call Log Sync',
+    projectType: 'Demo build',
     tech: ['trigger.dev', 'Supabase', 'REST API'],
     desc: 'A scheduled job that pulls every call from the Callyzer API and stores it in Supabase in batches, with retries for failed requests.',
     caseStudy: { context: 'Call records needed to be transferred from Callyzer into a structured database without relying on manual exports.', build: 'A scheduled trigger.dev job that reads the Callyzer API and writes records to Supabase in batches.', delivered: 'Automated call-log synchronization with retry handling for failed requests.' },
@@ -285,7 +293,7 @@ export const pages = [
     title: 'Work | Sahil',
     description: 'Project breakdowns across business CRMs, quotation workflows, client portals, custom apps and automation systems, including the context and what was delivered.',
     lines: ['Selected work'],
-    lede: 'A selection of real builds — from CRM and sales workflows to multi-platform portals and connected automation.',
+    lede: 'A transparent mix of real-world project work and clearly labelled demo builds, with the context, scope and tools behind each one.',
   },
   {
     path: '/about',

@@ -90,8 +90,8 @@ export function projectPageFor(path) {
   return {
     path,
     label: project.title,
-    title: `${project.title} — Project Case Study | Sahil`,
-    description: project.desc,
+    title: `${project.title} — ${project.projectType || 'Project'} | Sahil`,
+    description: `${project.projectType || 'Project'}: ${project.desc}`,
     project,
   };
 }
