@@ -4,6 +4,8 @@ import { onScrollTick, reducedMotion, stickyProgress } from '../lib/motion';
 import { ArrowUpRight, GitHub } from './Icons';
 import { useTilt } from './UI';
 import { PREVIEWS } from './previews/Previews';
+import { Link } from '../lib/router';
+import { projectSlug } from '../data/seo-pages';
 
 const LANG_COLORS = { TypeScript: '#3178c6', JavaScript: '#e0b400' };
 
@@ -42,6 +44,7 @@ export function Project({ project, headingLevel = 'h2' }) {
       {stage}
       <div className="project__body">
         <div>
+          <p className={`project__type ${project.projectType === 'Demo build' ? 'is-demo' : 'is-real'}`}>{project.projectType || 'Project'}</p>
           {project.badge && <p className="project__badge">{project.badge}</p>}
           {project.services && (
             <p className="project__svc">{project.services.map((id) => serviceFor(id)?.title).filter(Boolean).join(' + ')}</p>
@@ -59,14 +62,16 @@ export function Project({ project, headingLevel = 'h2' }) {
             <details className="project__case-study">
               <summary>Explore the build <span aria-hidden="true">+</span></summary>
               <dl>
-                <div><dt>Business context</dt><dd>{project.caseStudy.context}</dd></div>
-                <div><dt>What I built</dt><dd>{project.caseStudy.build}</dd></div>
-                <div><dt>Delivered</dt><dd>{project.caseStudy.delivered}</dd></div>
+                <div><dt>{project.projectType === 'Demo build' ? 'Demo brief' : 'Project context'}</dt><dd>{project.caseStudy.context}</dd></div>
+                <div><dt>{project.projectType === 'Demo build' ? 'Prototype approach' : 'What I built'}</dt><dd>{project.caseStudy.build}</dd></div>
+                <div><dt>{project.projectType === 'Demo build' ? 'What the demo covers' : 'What was delivered'}</dt><dd>{project.caseStudy.delivered}</dd></div>
               </dl>
             </details>
           )}
         </div>
-        {(project.live || project.link) && (
+        <div className="project__links">
+          <Link className="text-link" to={`/work/${projectSlug(project)}`}>Read case study <ArrowUpRight /></Link>
+          {(project.live || project.link) && (
           <div className="project__links">
             {project.live && (
               <a className="text-link" href={project.live} target="_blank" rel="noreferrer">
@@ -78,8 +83,8 @@ export function Project({ project, headingLevel = 'h2' }) {
                 <GitHub /> View the code
               </a>
             )}
-          </div>
-        )}
+          )}
+        </div>
       </div>
     </article>
   );
