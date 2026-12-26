@@ -3,9 +3,8 @@ import Enquiry from '../components/Enquiry';
 import Faq from '../components/Faq';
 import Plans from '../components/Plans';
 import Problems from '../components/Problems';
-import Rotator from '../components/motion/Rotator';
 import { Link } from '../lib/router';
-import { profile, projects, services, experience } from '../data/content';
+import { profile, projects, services } from '../data/content';
 import '../styles/business-redesign.css';
 
 const featured = [
@@ -19,7 +18,7 @@ function Blueprint() {
     <div className="product-scene" aria-label="Illustrated business workspace showing a CRM dashboard, client portal and connected automation">
       <div className="product-scene__glow" />
       <div className="scene-window">
-        <div className="scene-window__bar"><span className="scene-dots"><i /><i /><i /></span><span>workspace / overview</span><span className="scene-window__secure">● LIVE WORKSPACE</span></div>
+        <div className="scene-window__bar"><span className="scene-dots"><i /><i /><i /></span><span>workspace / overview</span><span className="scene-window__secure">SAMPLE DATA</span></div>
         <div className="scene-dashboard">
           <aside className="scene-sidebar"><b className="scene-brand"><i /> flowdesk</b><span className="is-active">◫ Overview</span><span>▤ Contacts</span><span>◷ Activity</span><span>⚙ Settings</span><div className="scene-profile"><i>SK</i><span><b>Workspace</b><small>Business account</small></span></div></aside>
           <div className="scene-main">
@@ -44,33 +43,15 @@ function NewHero() {
         <div className="new-hero__eyebrow"><span /> INDEPENDENT DEVELOPER & AUTOMATION BUILDER <span className="new-hero__location">BASED IN INDIA · WORKING WORLDWIDE</span></div>
         <div className="new-hero__grid">
           <div className="new-hero__copy">
-            <p className="new-hero__kicker">YOUR BUSINESS, WITH LESS BUSYWORK.</p>
-            <h1>I build systems that<br /><em><Rotator words={['save your team time', 'connect your tools', 'keep work moving']} active /></em>so you can grow.</h1>
-            <p className="new-hero__lede">I design and build the websites, portals, CRMs and automations that help small teams spend less time managing tools—and more time moving forward.</p>
-            <div className="new-hero__actions"><Link to="/contact" className="new-button">Discuss your project <ArrowUpRight /></Link><Link to="/work" className="new-text-link">Explore selected work <ArrowRight /></Link></div>
+            <p className="new-hero__kicker">FOR SMALL BUSINESSES AND STARTUPS</p>
+            <h1>Get more enquiries.<br />Do less manual work.</h1>
+            <p className="new-hero__lede">Websites, CRMs and automations for small businesses, built to solve your actual problem. Clear prices, and a reply within 24 hours.</p>
+            <div className="new-hero__actions"><Link to="/contact" className="new-button">Get a free plan <ArrowUpRight /></Link><Link to="/work" className="new-text-link">Explore selected work <ArrowRight /></Link></div>
             <div className="new-hero__trust"><img className="new-hero__avatar" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><span><b>Hey, I'm Sahil.</b><small>Web · No-code · Automation</small></span><span className="new-hero__trust-divider" /><span className="new-hero__availability"><i /> Available for select projects</span></div>
           </div>
           <Blueprint />
         </div>
         <div className="new-hero__bottom"><span>SCROLL TO EXPLORE</span><span>01 — 05</span></div>
-      </div>
-    </section>
-  );
-}
-
-function BusinessOutcomes() {
-  const items = [
-    ['01', 'Capture better enquiries', 'Clear websites and forms that give potential customers an obvious next step.'],
-    ['02', 'Keep work connected', 'Portals, CRMs and databases that give your team one dependable place to work.'],
-    ['03', 'Reduce repeat admin', 'Automations that move information and follow-ups between the tools you already use.'],
-  ];
-  return (
-    <section className="new-outcomes" aria-label="Business outcomes">
-      <div className="container">
-        <div className="new-outcomes__head"><span className="new-label">BUILT AROUND YOUR BUSINESS</span><p>Useful systems should make everyday work clearer—not add another tool to manage.</p></div>
-        <div className="new-outcomes__grid">
-          {items.map(([number, title, text]) => <article className="new-outcome" key={number}><span>{number}</span><h3>{title}</h3><p>{text}</p></article>)}
-        </div>
       </div>
     </section>
   );
@@ -145,10 +126,9 @@ function Approach() {
 }
 
 function AboutAndContact() {
-  const current = experience.find((e) => e.kind === 'work' && e.current);
-  return <section className="new-about"><div className="container new-about__grid"><img className="new-about__mark" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><div><span className="new-label">A LITTLE ABOUT ME</span><h2>Builder mindset.<br /><em>Business first.</em></h2><p>I'm Sahil, a developer working across no-code platforms, frontend engineering and workflow automation. At {current?.org || 'VR Automations'}, I turn business requirements into portals, internal tools and connected workflows. I care about making the result useful, maintainable and easy for a team to run.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make work<br />flow better.</h3><Link to="/contact" className="new-button">Tell me what you need <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>;
+  return <section className="new-about"><div className="container new-about__grid"><img className="new-about__mark" src={profile.photo} onError={(event) => { event.currentTarget.onerror = null; event.currentTarget.src = profile.photoFallback; }} alt="Sahil" /><div><span className="new-label">A LITTLE ABOUT ME</span><h2>Builder mindset.<br /><em>Business first.</em></h2><p>I'm Sahil, a developer working across no-code platforms, frontend engineering and workflow automation. I turn business requirements into websites, portals, internal tools and connected workflows. I care about making the result useful, maintainable and easy for a team to run.</p><Link to="/about" className="new-text-link">More about my approach <ArrowRight /></Link></div><div className="new-about__cta"><span>HAVE A PROJECT IN MIND?</span><h3>Let's make work<br />flow better.</h3><Link to="/contact" className="new-button">Tell me what you need <ArrowUpRight /></Link><a href={`mailto:${profile.email}`} className="new-about__email">{profile.email}</a></div></div></section>;
 }
 
 export default function Home() {
-  return <div className="new-home"><NewHero /><Problems /><BusinessOutcomes /><SelectedWork /><Plans /><CapabilitySection /><Approach /><Faq /><AboutAndContact /><Enquiry /></div>;
+  return <div className="new-home"><NewHero /><Problems /><SelectedWork /><Plans /><CapabilitySection /><Approach /><Faq /><AboutAndContact /><Enquiry /></div>;
 }
