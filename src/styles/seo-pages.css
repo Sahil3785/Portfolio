@@ -28,3 +28,24 @@
 .project-detail__media img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;border-radius:1rem}
 .project-detail__actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.5rem}
 @media(max-width:640px){.service-content-grid{grid-template-columns:1fr;gap:.35rem}.service-landing__body{padding-left:20px;padding-right:20px}.service-landing__closing{padding:1.5rem}}
+
+.project__type,.project-detail__type{display:inline-flex;align-items:center;width:fit-content;margin:0 0 .55rem;padding:.35rem .7rem;border:1px solid var(--line-2);border-radius:999px;font-size:.72rem;font-weight:700;letter-spacing:.035em;color:var(--ink-2);background:var(--surface)}
+.project__type.is-demo,.project-detail__type.is-demo{background:var(--surface-2);border-style:dashed;color:var(--muted)}
+.project__type.is-real,.project-detail__type.is-real{border-color:var(--accent);color:var(--accent-ink);background:var(--accent-soft)}
+.project-detail__type{margin:0 0 1rem}
+.project-detail__body{max-width:900px}
+.project-detail__section{margin:0 0 clamp(3rem,6vw,5rem)}
+.project-detail__section h2{margin:.6rem 0 1rem}
+.project-detail__section p{max-width:72ch;line-height:1.85}
+.project-detail__notice{padding:1.25rem 1.5rem;margin:0 0 3rem;border:1px dashed var(--line-2);border-radius:1rem;background:var(--surface-2)}
+.project-detail__notice p{margin:.45rem 0 0;line-height:1.7}
+.project-detail__tech{display:flex;flex-wrap:wrap;gap:.65rem;padding:0;list-style:none}
+.project-detail__tech li{padding:.55rem .85rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.9rem}
+.project-detail__closing{padding:clamp(2rem,5vw,4rem);border:1px solid var(--line);border-radius:1.25rem;margin:3rem 0 1.5rem;background:var(--surface)}
+.project-detail__closing h2{margin:.75rem 0}
+.project-detail__closing p{max-width:65ch;line-height:1.8}
+.project-detail__closing .btn{margin-top:1rem}
+.project-detail__back{margin-top:2rem}
+.project-detail__back a{text-decoration:underline;text-underline-offset:4px}
+.project__links{display:flex;flex-wrap:wrap;gap:1rem}
+@media(max-width:640px){.project-detail__body{padding-left:20px;padding-right:20px}.project-detail__notice{padding:1rem}}
