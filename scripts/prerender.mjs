@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 
 const root = process.cwd();
 const dist = join(root, 'dist');
-const routes = ['/', '/services', '/work', '/about', '/experience', '/skills', '/contact', '/client-portal-development', '/custom-crm', '/business-automation', '/business-websites', '/blog', '/404'];
+const routes = ['/', '/services', '/work', '/pricing', '/about', '/experience', '/skills', '/contact', '/client-portal-development', '/custom-crm', '/business-automation', '/business-websites', '/blog', '/404'];
 const siteUrl = 'https://www.buildwithsahil.me';
 const vite = await createServer({
   configFile: join(root, 'vite.config.js'),
