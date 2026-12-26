@@ -476,7 +476,7 @@ export const faqs = [
 export const briefOptions = {
   tools: ['Google Sheets', 'Airtable', 'Softr', 'Supabase', 'Framer', 'Squarespace', 'Shopify', 'WhatsApp', 'Gmail', 'Notion', 'A CRM', 'Other'],
   size: ['A quick fix or small task', 'A complete project', 'Ongoing work', 'Not sure yet'],
-  budget: ['Under ₹15,000', '₹15,000–₹30,000', '₹30,000–₹60,000', '₹60,000+', 'Not sure yet'],
+  budget: ['Under ₹15,000', '₹15,000–₹30,000', '₹30,000–₹60,000', '₹60,000–₹90,000', '₹90,000+', 'Not sure yet'],
   timeline: ['As soon as possible', 'Within a month', 'Within 3 months', 'Flexible'],
 };
 
