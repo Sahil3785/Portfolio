@@ -1,4 +1,8 @@
 import { ArrowRight, ArrowUpRight } from '../components/Icons';
+import Enquiry from '../components/Enquiry';
+import Faq from '../components/Faq';
+import Plans from '../components/Plans';
+import Problems from '../components/Problems';
 import Rotator from '../components/motion/Rotator';
 import { Link } from '../lib/router';
 import { profile, projects, services, experience } from '../data/content';
@@ -146,5 +150,5 @@ function AboutAndContact() {
 }
 
 export default function Home() {
-  return <div className="new-home"><NewHero /><BusinessOutcomes /><CapabilitySection /><SelectedWork /><Approach /><AboutAndContact /></div>;
+  return <div className="new-home"><NewHero /><Problems /><BusinessOutcomes /><SelectedWork /><Plans /><CapabilitySection /><Approach /><Faq /><AboutAndContact /><Enquiry /></div>;
 }
